@@ -1,0 +1,4298 @@
+{
+  "empresa": "09",
+  "source_tables": [
+    "TMINDICE.DBF",
+    "TMSECCIO.DBF",
+    "TMOBJETO.DBF",
+    "TMRESRAP.DBF",
+    "TMCAMPO.DBF"
+  ],
+  "summary": {
+    "total_indices": 5,
+    "total_secciones": 16,
+    "total_objetos": 94,
+    "total_respuestas_enlazadas": 509,
+    "total_grupos_tmresrap": 63
+  },
+  "indices": [
+    {
+      "tmindiceid": "0155",
+      "parent": "0_",
+      "orden": 3,
+      "clave": "LOCALIDAD",
+      "texto": "Localidad Tabulada",
+      "secciones": [
+        {
+          "tmseccioid": 1,
+          "orden": 1,
+          "etiqueta": "TIPO DE NÚCLEO",
+          "tmtiobjeid": 3,
+          "tipusoid": "",
+          "destino_campo": {
+            "tmcampoid": 1,
+            "tabla": "LocEnt",
+            "campo": "TIPONUCLEO",
+            "descripcion": "Tipo de núcleo"
+          },
+          "objetos": [
+            {
+              "tmobjetoid": 1,
+              "orden": 1,
+              "texto": "TIPO DE NÚCLEO",
+              "tmresagrid": "ENTGEN",
+              "cajadicion": 1,
+              "tipusoid": "",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "CAPITAL DEL ESTADO",
+                  "descrlarga": "Es la capital del estado."
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "CAPITAL AUTONÓMICA",
+                  "descrlarga": "Es la capital autonómica."
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "CAPITAL DE PROVINCIA",
+                  "descrlarga": "Es la capital de la provincia."
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "CABECERA COMARCAL",
+                  "descrlarga": "Es cabecera comarcal."
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "NÚCLEO AUTÓNOMO",
+                  "descrlarga": "Es un núcleo autónomo."
+                },
+                {
+                  "tmresrapid": 6,
+                  "orden": 6,
+                  "descrcorta": "NÚCLEO SATÉLITE",
+                  "descrlarga": "Es un núcleo satélite del municipio."
+                },
+                {
+                  "tmresrapid": 7,
+                  "orden": 7,
+                  "descrcorta": "PEDANÍA/PARROQUIA",
+                  "descrlarga": "Es una pedanía del municipio."
+                },
+                {
+                  "tmresrapid": 8,
+                  "orden": 8,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 2,
+              "orden": 2,
+              "texto": "OCUPACIÓN LABORAL",
+              "tmresagrid": "OCULAB",
+              "cajadicion": 1,
+              "tipusoid": "",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "MERCADO PRIMARIO",
+                  "descrlarga": "Predomina el mercado primario."
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "MERCADO SECUNDARIO",
+                  "descrlarga": "Predomina el mercado secundario."
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "MERCADO PRIMARIO Y SECUNDARIO",
+                  "descrlarga": "Mercado primario y secundario."
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "INEXISTENTE",
+                  "descrlarga": "Inexistente."
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 3,
+              "orden": 3,
+              "texto": "EVOLUCIÓN DE LA POBLACIÓN",
+              "tmresagrid": "ANTEDK",
+              "cajadicion": 1,
+              "tipusoid": "",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "CRECIENTE",
+                  "descrlarga": "La tendencia es creciente."
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "DECRECIENTE",
+                  "descrlarga": "La tendencia es decreciente."
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "ESTABLE",
+                  "descrlarga": "Se mantiene estable."
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tmseccioid": 2,
+          "orden": 2,
+          "etiqueta": "POBLACIÓN",
+          "tmtiobjeid": 1,
+          "tipusoid": "",
+          "destino_campo": {
+            "tmcampoid": 18,
+            "tabla": "LocEnt",
+            "campo": "NumHab",
+            "descripcion": ""
+          },
+          "objetos": [
+            {
+              "tmobjetoid": 1,
+              "orden": 1,
+              "texto": "POBLACIÓN DE DERECHO",
+              "tmresagrid": "ANTEDI",
+              "cajadicion": 1,
+              "tipusoid": "",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "POBLACIÓN DE DERECHO (especificar)",
+                  "descrlarga": "El número de habitantes de derecho según el padrón del Instituto Nacional de Estadística del año 2016 es de"
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tmindiceid": "0201",
+      "parent": "0_",
+      "orden": 5,
+      "clave": "ENTORNO",
+      "texto": "Entorno Tabulado",
+      "secciones": [
+        {
+          "tmseccioid": 1,
+          "orden": 1,
+          "etiqueta": "TIPIFICACIÓN URBANA",
+          "tmtiobjeid": 4,
+          "tipusoid": "R",
+          "destino_campo": {
+            "tmcampoid": 2,
+            "tabla": "LocEnt",
+            "campo": "NIVELRENTA",
+            "descripcion": ""
+          },
+          "objetos": [
+            {
+              "tmobjetoid": 1,
+              "orden": 1,
+              "texto": "TIPIFICACIÓN URBANA",
+              "tmresagrid": "AUTPUB",
+              "cajadicion": 1,
+              "tipusoid": "R",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "URBANO CÉNTRICO",
+                  "descrlarga": "Se ubica en una zona céntrica del núcleo urbano."
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "URBANO PERIFÉRICO",
+                  "descrlarga": "Se ubica en una zona periférica del núcleo urbano."
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "SUBURBANO",
+                  "descrlarga": "Se ubica en una zona suburbana del municipio."
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "RURAL",
+                  "descrlarga": "Se ubica en zona rural."
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 1,
+              "orden": 1,
+              "texto": "TIPO DE COMERCIO",
+              "tmresagrid": "TIPCOMER",
+              "cajadicion": 1,
+              "tipusoid": "C",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "PEQUEÑO Y MEDIO COMERCIO CONSUMO DIARIO",
+                  "descrlarga": "Locales con productos de 1ª necesidad"
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "PEQUEÑO Y MEDIO COMERCIO SUNTUARIO",
+                  "descrlarga": "Locales con productos con Marca Comercial."
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "PEQUEÑO Y MEDIO COMERCIO",
+                  "descrlarga": "Locales de tamaño pequeño y medio"
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "PEQUEÑO, MEDIANO Y GRAN COMERCIO",
+                  "descrlarga": "Supermercados y Mercados Centrales tradicionales"
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "MEDIANAS SUPERFICIES",
+                  "descrlarga": "Medianas superficies"
+                },
+                {
+                  "tmresrapid": 6,
+                  "orden": 6,
+                  "descrcorta": "GRANDES SUPERFICIES",
+                  "descrlarga": "Centros Comerciales"
+                },
+                {
+                  "tmresrapid": 7,
+                  "orden": 7,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 1,
+              "orden": 1,
+              "texto": "TIPO DE INDUSTRIA",
+              "tmresagrid": "TIPINDLC",
+              "cajadicion": 1,
+              "tipusoid": "I",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "NAVE TIPO NIDO PEQUEÑA INDUSTRIA Y ALMACÉN",
+                  "descrlarga": "Pequeña industria con nave tipo nido y almacenes"
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "NAVE MEDIANA INDUSTRIA Y ALMACÉN",
+                  "descrlarga": "Mediana industria"
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "GRANDES NAVES INDUSTRIALES",
+                  "descrlarga": "Grandes naves industriales"
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "GRANDES NAVES LOGÍSTICAS Y ALMACENAMIENTO",
+                  "descrlarga": "Grandes naves logísticas y almacenamiento"
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "GRANDES NAVES INDUSTRIALES, LOGÍSTICAS Y ALMACENAMIENTO",
+                  "descrlarga": "Grandes naves industriales logísticas y almacenamiento"
+                },
+                {
+                  "tmresrapid": 6,
+                  "orden": 6,
+                  "descrcorta": "NAVES FABRICACIÓN Y TRANSFORMACIÓN",
+                  "descrlarga": "Naves de fabricación y transformación."
+                },
+                {
+                  "tmresrapid": 7,
+                  "orden": 7,
+                  "descrcorta": "EDIFICIOS INDUSTRIALES EN ALTURA",
+                  "descrlarga": "Edificios industriales en altura"
+                },
+                {
+                  "tmresrapid": 8,
+                  "orden": 8,
+                  "descrcorta": "EDIFICIOS TECNOLÓGICOS",
+                  "descrlarga": "Edificios tecnológicos"
+                },
+                {
+                  "tmresrapid": 9,
+                  "orden": 9,
+                  "descrcorta": "NAVES COMERCIALES",
+                  "descrlarga": "Naves comerciales"
+                },
+                {
+                  "tmresrapid": 10,
+                  "orden": 10,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 2,
+              "orden": 2,
+              "texto": "USO CARACTERÍSTICO",
+              "tmresagrid": "USOCAR",
+              "cajadicion": 1,
+              "tipusoid": "R",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "RESIDENCIAL",
+                  "descrlarga": "El predominante es el residencial."
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "TERCIARIO",
+                  "descrlarga": "El predominante es el terciario."
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "INDUSTRIAL",
+                  "descrlarga": "El predominante es el industrial."
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "TURÍSTICO",
+                  "descrlarga": "El predominante es el turístico."
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "DOTACIONAL",
+                  "descrlarga": "El predominante es el dotacional."
+                },
+                {
+                  "tmresrapid": 6,
+                  "orden": 6,
+                  "descrcorta": "RURAL",
+                  "descrlarga": "El predominante es el agrícola."
+                },
+                {
+                  "tmresrapid": 7,
+                  "orden": 7,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 2,
+              "orden": 2,
+              "texto": "GRADO DE OCUPACIÓN LOCALES",
+              "tmresagrid": "GROCLOC",
+              "cajadicion": 1,
+              "tipusoid": "C",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "ALTO",
+                  "descrlarga": "El grado de ocupación de los locales es alto"
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "MEDIO",
+                  "descrlarga": "El grado de ocupación de los locales es medio"
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "BAJO",
+                  "descrlarga": "El grado de ocupación de los locales es bajo"
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "MUY BAJO",
+                  "descrlarga": "El grado de ocupación de los locales es muy bajo"
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 2,
+              "orden": 2,
+              "texto": "GRADO DE OCUPACION NAVES",
+              "tmresagrid": "GRAOCN",
+              "cajadicion": 1,
+              "tipusoid": "I",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "MUY ALTO",
+                  "descrlarga": "El grado de ocupación de las naves es muy alto"
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "ALTO",
+                  "descrlarga": "El grado de ocupación de las naves es alto"
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "MEDIO",
+                  "descrlarga": "El grado de ocupación de las naves es medio"
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "BAJO",
+                  "descrlarga": "El grado de ocupación de las naves es bajo"
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "MUY BAJO",
+                  "descrlarga": "El grado de ocupación de las naves es muy bajo"
+                },
+                {
+                  "tmresrapid": 6,
+                  "orden": 6,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 3,
+              "orden": 3,
+              "texto": "NIVEL DE RENTA DEL ENTORNO",
+              "tmresagrid": "AGUCAL",
+              "cajadicion": 1,
+              "tipusoid": "R",
+              "respuestas": [
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "ALTO",
+                  "descrlarga": "Se considera alto."
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "MEDIO",
+                  "descrlarga": "Se considera medio."
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "MEDIO-ALTO",
+                  "descrlarga": "Se considera medio-alto."
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "MEDIO-BAJO",
+                  "descrlarga": "Se considera medio-bajo."
+                },
+                {
+                  "tmresrapid": 6,
+                  "orden": 6,
+                  "descrcorta": "BAJO",
+                  "descrlarga": "Se considera bajo."
+                },
+                {
+                  "tmresrapid": 7,
+                  "orden": 7,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 3,
+              "orden": 3,
+              "texto": "TRANSITO DE PEATONES",
+              "tmresagrid": "TRANPEA",
+              "cajadicion": 1,
+              "tipusoid": "C",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "MUY ALTO",
+                  "descrlarga": "Existe un tránsito de peatones muy alto"
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "ALTO",
+                  "descrlarga": "Existe un tránsito de peatones alto"
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "MEDIO",
+                  "descrlarga": "Existe un tránsito de peatones medio"
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "BAJO",
+                  "descrlarga": "Existe un tránsito de peatones bajo"
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "MUY BAJO",
+                  "descrlarga": "Existe un tránsito de peatones muy bajo"
+                },
+                {
+                  "tmresrapid": 6,
+                  "orden": 6,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 3,
+              "orden": 3,
+              "texto": "ACCESIBILIDAD POR CARRETERA",
+              "tmresagrid": "ACCCAR",
+              "cajadicion": 1,
+              "tipusoid": "I",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "DIRECTA POR CARRETERAS DE PRIMER ORDEN",
+                  "descrlarga": "Acceso directo por carreteras de primer orden"
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "INDIRECTA A CARRETERAS DE PRIMER ORDEN",
+                  "descrlarga": "Acceso indirecto por carreteras de primer orden"
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "POR CARRETERAS DE SEGUNDO ORDEN",
+                  "descrlarga": "Acceso por carreteras de segundo orden"
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "POR CARRETERAS DE TERCER ORDEN",
+                  "descrlarga": "Acceso por carreteras de primer orden"
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 4,
+              "orden": 4,
+              "texto": "TRANSITO DE VEHICULOS",
+              "tmresagrid": "TRANVEH",
+              "cajadicion": 1,
+              "tipusoid": "C",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "MUY ALTO",
+                  "descrlarga": "Tránsito de vehículos muy alto"
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "ALTO",
+                  "descrlarga": "Tránsito de vehículos alto"
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "MEDIO",
+                  "descrlarga": "Tránsito de vehículos medio"
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "BAJO",
+                  "descrlarga": "Tránsito de vehículos bajo"
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "MUY BAJO",
+                  "descrlarga": "Tránsito de vehículos muy bajo"
+                },
+                {
+                  "tmresrapid": 6,
+                  "orden": 6,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 4,
+              "orden": 4,
+              "texto": "CARACTERÍSTICAS FÍSICAS INDUSTRIALES NAVE",
+              "tmresagrid": "CARFISIN",
+              "cajadicion": 1,
+              "tipusoid": "I",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "MUY BUENAS",
+                  "descrlarga": "Naves industriales con distribución polivalente"
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "BUENAS",
+                  "descrlarga": "Naves industriales aprovechables"
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "NORMALES",
+                  "descrlarga": "Sin problemas de aprovechamiento industrial"
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "MALAS",
+                  "descrlarga": "Difícil de aprovechar"
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "MUY MALAS",
+                  "descrlarga": "Muy difícil de aprovechar"
+                },
+                {
+                  "tmresrapid": 6,
+                  "orden": 6,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 5,
+              "orden": 5,
+              "texto": "ACCESIBILIDAD",
+              "tmresagrid": "ACCELOC",
+              "cajadicion": 1,
+              "tipusoid": "C",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "MUY BUENA",
+                  "descrlarga": "Zona comercial con muy buena accesibilidad"
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "BUENA",
+                  "descrlarga": "Zona comercial con buena accesibilidad"
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "NORMAL",
+                  "descrlarga": "Zona comercial con accesibilidad media"
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "MALA",
+                  "descrlarga": "Zona comercial con mala accesibilidad"
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "MUY MALA",
+                  "descrlarga": "Zona comercial con muy mala accesibilidad"
+                },
+                {
+                  "tmresrapid": 6,
+                  "orden": 6,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 6,
+              "orden": 6,
+              "texto": "CARACTERÍSTICAS FÍSICAS COMERCIALES LOCAL",
+              "tmresagrid": "CARCOML",
+              "cajadicion": 1,
+              "tipusoid": "C",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "MUY BUENAS",
+                  "descrlarga": "Locales comerciales con distribución polivalente"
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "BUENAS",
+                  "descrlarga": "Locales comerciales aprovechables"
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "NORMALES",
+                  "descrlarga": "Sin problemas de aprovechamiento comercial"
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "MALAS",
+                  "descrlarga": "Difícil de aprovechar"
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "MUY MALAS",
+                  "descrlarga": "Muy difícil de aprovechar"
+                },
+                {
+                  "tmresrapid": 6,
+                  "orden": 6,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tmseccioid": 1,
+          "orden": 1,
+          "etiqueta": "TIPIFICACIÓN COMERCIAL",
+          "tmtiobjeid": 4,
+          "tipusoid": "C",
+          "destino_campo": {
+            "tmcampoid": 2,
+            "tabla": "LocEnt",
+            "campo": "NIVELRENTA",
+            "descripcion": ""
+          },
+          "objetos": [
+            {
+              "tmobjetoid": 1,
+              "orden": 1,
+              "texto": "TIPIFICACIÓN URBANA",
+              "tmresagrid": "AUTPUB",
+              "cajadicion": 1,
+              "tipusoid": "R",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "URBANO CÉNTRICO",
+                  "descrlarga": "Se ubica en una zona céntrica del núcleo urbano."
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "URBANO PERIFÉRICO",
+                  "descrlarga": "Se ubica en una zona periférica del núcleo urbano."
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "SUBURBANO",
+                  "descrlarga": "Se ubica en una zona suburbana del municipio."
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "RURAL",
+                  "descrlarga": "Se ubica en zona rural."
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 1,
+              "orden": 1,
+              "texto": "TIPO DE COMERCIO",
+              "tmresagrid": "TIPCOMER",
+              "cajadicion": 1,
+              "tipusoid": "C",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "PEQUEÑO Y MEDIO COMERCIO CONSUMO DIARIO",
+                  "descrlarga": "Locales con productos de 1ª necesidad"
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "PEQUEÑO Y MEDIO COMERCIO SUNTUARIO",
+                  "descrlarga": "Locales con productos con Marca Comercial."
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "PEQUEÑO Y MEDIO COMERCIO",
+                  "descrlarga": "Locales de tamaño pequeño y medio"
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "PEQUEÑO, MEDIANO Y GRAN COMERCIO",
+                  "descrlarga": "Supermercados y Mercados Centrales tradicionales"
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "MEDIANAS SUPERFICIES",
+                  "descrlarga": "Medianas superficies"
+                },
+                {
+                  "tmresrapid": 6,
+                  "orden": 6,
+                  "descrcorta": "GRANDES SUPERFICIES",
+                  "descrlarga": "Centros Comerciales"
+                },
+                {
+                  "tmresrapid": 7,
+                  "orden": 7,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 1,
+              "orden": 1,
+              "texto": "TIPO DE INDUSTRIA",
+              "tmresagrid": "TIPINDLC",
+              "cajadicion": 1,
+              "tipusoid": "I",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "NAVE TIPO NIDO PEQUEÑA INDUSTRIA Y ALMACÉN",
+                  "descrlarga": "Pequeña industria con nave tipo nido y almacenes"
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "NAVE MEDIANA INDUSTRIA Y ALMACÉN",
+                  "descrlarga": "Mediana industria"
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "GRANDES NAVES INDUSTRIALES",
+                  "descrlarga": "Grandes naves industriales"
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "GRANDES NAVES LOGÍSTICAS Y ALMACENAMIENTO",
+                  "descrlarga": "Grandes naves logísticas y almacenamiento"
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "GRANDES NAVES INDUSTRIALES, LOGÍSTICAS Y ALMACENAMIENTO",
+                  "descrlarga": "Grandes naves industriales logísticas y almacenamiento"
+                },
+                {
+                  "tmresrapid": 6,
+                  "orden": 6,
+                  "descrcorta": "NAVES FABRICACIÓN Y TRANSFORMACIÓN",
+                  "descrlarga": "Naves de fabricación y transformación."
+                },
+                {
+                  "tmresrapid": 7,
+                  "orden": 7,
+                  "descrcorta": "EDIFICIOS INDUSTRIALES EN ALTURA",
+                  "descrlarga": "Edificios industriales en altura"
+                },
+                {
+                  "tmresrapid": 8,
+                  "orden": 8,
+                  "descrcorta": "EDIFICIOS TECNOLÓGICOS",
+                  "descrlarga": "Edificios tecnológicos"
+                },
+                {
+                  "tmresrapid": 9,
+                  "orden": 9,
+                  "descrcorta": "NAVES COMERCIALES",
+                  "descrlarga": "Naves comerciales"
+                },
+                {
+                  "tmresrapid": 10,
+                  "orden": 10,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 2,
+              "orden": 2,
+              "texto": "USO CARACTERÍSTICO",
+              "tmresagrid": "USOCAR",
+              "cajadicion": 1,
+              "tipusoid": "R",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "RESIDENCIAL",
+                  "descrlarga": "El predominante es el residencial."
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "TERCIARIO",
+                  "descrlarga": "El predominante es el terciario."
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "INDUSTRIAL",
+                  "descrlarga": "El predominante es el industrial."
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "TURÍSTICO",
+                  "descrlarga": "El predominante es el turístico."
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "DOTACIONAL",
+                  "descrlarga": "El predominante es el dotacional."
+                },
+                {
+                  "tmresrapid": 6,
+                  "orden": 6,
+                  "descrcorta": "RURAL",
+                  "descrlarga": "El predominante es el agrícola."
+                },
+                {
+                  "tmresrapid": 7,
+                  "orden": 7,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 2,
+              "orden": 2,
+              "texto": "GRADO DE OCUPACIÓN LOCALES",
+              "tmresagrid": "GROCLOC",
+              "cajadicion": 1,
+              "tipusoid": "C",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "ALTO",
+                  "descrlarga": "El grado de ocupación de los locales es alto"
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "MEDIO",
+                  "descrlarga": "El grado de ocupación de los locales es medio"
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "BAJO",
+                  "descrlarga": "El grado de ocupación de los locales es bajo"
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "MUY BAJO",
+                  "descrlarga": "El grado de ocupación de los locales es muy bajo"
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 2,
+              "orden": 2,
+              "texto": "GRADO DE OCUPACION NAVES",
+              "tmresagrid": "GRAOCN",
+              "cajadicion": 1,
+              "tipusoid": "I",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "MUY ALTO",
+                  "descrlarga": "El grado de ocupación de las naves es muy alto"
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "ALTO",
+                  "descrlarga": "El grado de ocupación de las naves es alto"
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "MEDIO",
+                  "descrlarga": "El grado de ocupación de las naves es medio"
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "BAJO",
+                  "descrlarga": "El grado de ocupación de las naves es bajo"
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "MUY BAJO",
+                  "descrlarga": "El grado de ocupación de las naves es muy bajo"
+                },
+                {
+                  "tmresrapid": 6,
+                  "orden": 6,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 3,
+              "orden": 3,
+              "texto": "NIVEL DE RENTA DEL ENTORNO",
+              "tmresagrid": "AGUCAL",
+              "cajadicion": 1,
+              "tipusoid": "R",
+              "respuestas": [
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "ALTO",
+                  "descrlarga": "Se considera alto."
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "MEDIO",
+                  "descrlarga": "Se considera medio."
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "MEDIO-ALTO",
+                  "descrlarga": "Se considera medio-alto."
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "MEDIO-BAJO",
+                  "descrlarga": "Se considera medio-bajo."
+                },
+                {
+                  "tmresrapid": 6,
+                  "orden": 6,
+                  "descrcorta": "BAJO",
+                  "descrlarga": "Se considera bajo."
+                },
+                {
+                  "tmresrapid": 7,
+                  "orden": 7,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 3,
+              "orden": 3,
+              "texto": "TRANSITO DE PEATONES",
+              "tmresagrid": "TRANPEA",
+              "cajadicion": 1,
+              "tipusoid": "C",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "MUY ALTO",
+                  "descrlarga": "Existe un tránsito de peatones muy alto"
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "ALTO",
+                  "descrlarga": "Existe un tránsito de peatones alto"
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "MEDIO",
+                  "descrlarga": "Existe un tránsito de peatones medio"
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "BAJO",
+                  "descrlarga": "Existe un tránsito de peatones bajo"
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "MUY BAJO",
+                  "descrlarga": "Existe un tránsito de peatones muy bajo"
+                },
+                {
+                  "tmresrapid": 6,
+                  "orden": 6,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 3,
+              "orden": 3,
+              "texto": "ACCESIBILIDAD POR CARRETERA",
+              "tmresagrid": "ACCCAR",
+              "cajadicion": 1,
+              "tipusoid": "I",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "DIRECTA POR CARRETERAS DE PRIMER ORDEN",
+                  "descrlarga": "Acceso directo por carreteras de primer orden"
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "INDIRECTA A CARRETERAS DE PRIMER ORDEN",
+                  "descrlarga": "Acceso indirecto por carreteras de primer orden"
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "POR CARRETERAS DE SEGUNDO ORDEN",
+                  "descrlarga": "Acceso por carreteras de segundo orden"
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "POR CARRETERAS DE TERCER ORDEN",
+                  "descrlarga": "Acceso por carreteras de primer orden"
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 4,
+              "orden": 4,
+              "texto": "TRANSITO DE VEHICULOS",
+              "tmresagrid": "TRANVEH",
+              "cajadicion": 1,
+              "tipusoid": "C",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "MUY ALTO",
+                  "descrlarga": "Tránsito de vehículos muy alto"
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "ALTO",
+                  "descrlarga": "Tránsito de vehículos alto"
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "MEDIO",
+                  "descrlarga": "Tránsito de vehículos medio"
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "BAJO",
+                  "descrlarga": "Tránsito de vehículos bajo"
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "MUY BAJO",
+                  "descrlarga": "Tránsito de vehículos muy bajo"
+                },
+                {
+                  "tmresrapid": 6,
+                  "orden": 6,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 4,
+              "orden": 4,
+              "texto": "CARACTERÍSTICAS FÍSICAS INDUSTRIALES NAVE",
+              "tmresagrid": "CARFISIN",
+              "cajadicion": 1,
+              "tipusoid": "I",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "MUY BUENAS",
+                  "descrlarga": "Naves industriales con distribución polivalente"
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "BUENAS",
+                  "descrlarga": "Naves industriales aprovechables"
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "NORMALES",
+                  "descrlarga": "Sin problemas de aprovechamiento industrial"
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "MALAS",
+                  "descrlarga": "Difícil de aprovechar"
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "MUY MALAS",
+                  "descrlarga": "Muy difícil de aprovechar"
+                },
+                {
+                  "tmresrapid": 6,
+                  "orden": 6,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 5,
+              "orden": 5,
+              "texto": "ACCESIBILIDAD",
+              "tmresagrid": "ACCELOC",
+              "cajadicion": 1,
+              "tipusoid": "C",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "MUY BUENA",
+                  "descrlarga": "Zona comercial con muy buena accesibilidad"
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "BUENA",
+                  "descrlarga": "Zona comercial con buena accesibilidad"
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "NORMAL",
+                  "descrlarga": "Zona comercial con accesibilidad media"
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "MALA",
+                  "descrlarga": "Zona comercial con mala accesibilidad"
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "MUY MALA",
+                  "descrlarga": "Zona comercial con muy mala accesibilidad"
+                },
+                {
+                  "tmresrapid": 6,
+                  "orden": 6,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 6,
+              "orden": 6,
+              "texto": "CARACTERÍSTICAS FÍSICAS COMERCIALES LOCAL",
+              "tmresagrid": "CARCOML",
+              "cajadicion": 1,
+              "tipusoid": "C",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "MUY BUENAS",
+                  "descrlarga": "Locales comerciales con distribución polivalente"
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "BUENAS",
+                  "descrlarga": "Locales comerciales aprovechables"
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "NORMALES",
+                  "descrlarga": "Sin problemas de aprovechamiento comercial"
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "MALAS",
+                  "descrlarga": "Difícil de aprovechar"
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "MUY MALAS",
+                  "descrlarga": "Muy difícil de aprovechar"
+                },
+                {
+                  "tmresrapid": 6,
+                  "orden": 6,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tmseccioid": 1,
+          "orden": 1,
+          "etiqueta": "TIPIFICACIÓN INDUSTRIAL",
+          "tmtiobjeid": 4,
+          "tipusoid": "I",
+          "destino_campo": {
+            "tmcampoid": 2,
+            "tabla": "LocEnt",
+            "campo": "NIVELRENTA",
+            "descripcion": ""
+          },
+          "objetos": [
+            {
+              "tmobjetoid": 1,
+              "orden": 1,
+              "texto": "TIPIFICACIÓN URBANA",
+              "tmresagrid": "AUTPUB",
+              "cajadicion": 1,
+              "tipusoid": "R",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "URBANO CÉNTRICO",
+                  "descrlarga": "Se ubica en una zona céntrica del núcleo urbano."
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "URBANO PERIFÉRICO",
+                  "descrlarga": "Se ubica en una zona periférica del núcleo urbano."
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "SUBURBANO",
+                  "descrlarga": "Se ubica en una zona suburbana del municipio."
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "RURAL",
+                  "descrlarga": "Se ubica en zona rural."
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 1,
+              "orden": 1,
+              "texto": "TIPO DE COMERCIO",
+              "tmresagrid": "TIPCOMER",
+              "cajadicion": 1,
+              "tipusoid": "C",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "PEQUEÑO Y MEDIO COMERCIO CONSUMO DIARIO",
+                  "descrlarga": "Locales con productos de 1ª necesidad"
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "PEQUEÑO Y MEDIO COMERCIO SUNTUARIO",
+                  "descrlarga": "Locales con productos con Marca Comercial."
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "PEQUEÑO Y MEDIO COMERCIO",
+                  "descrlarga": "Locales de tamaño pequeño y medio"
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "PEQUEÑO, MEDIANO Y GRAN COMERCIO",
+                  "descrlarga": "Supermercados y Mercados Centrales tradicionales"
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "MEDIANAS SUPERFICIES",
+                  "descrlarga": "Medianas superficies"
+                },
+                {
+                  "tmresrapid": 6,
+                  "orden": 6,
+                  "descrcorta": "GRANDES SUPERFICIES",
+                  "descrlarga": "Centros Comerciales"
+                },
+                {
+                  "tmresrapid": 7,
+                  "orden": 7,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 1,
+              "orden": 1,
+              "texto": "TIPO DE INDUSTRIA",
+              "tmresagrid": "TIPINDLC",
+              "cajadicion": 1,
+              "tipusoid": "I",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "NAVE TIPO NIDO PEQUEÑA INDUSTRIA Y ALMACÉN",
+                  "descrlarga": "Pequeña industria con nave tipo nido y almacenes"
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "NAVE MEDIANA INDUSTRIA Y ALMACÉN",
+                  "descrlarga": "Mediana industria"
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "GRANDES NAVES INDUSTRIALES",
+                  "descrlarga": "Grandes naves industriales"
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "GRANDES NAVES LOGÍSTICAS Y ALMACENAMIENTO",
+                  "descrlarga": "Grandes naves logísticas y almacenamiento"
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "GRANDES NAVES INDUSTRIALES, LOGÍSTICAS Y ALMACENAMIENTO",
+                  "descrlarga": "Grandes naves industriales logísticas y almacenamiento"
+                },
+                {
+                  "tmresrapid": 6,
+                  "orden": 6,
+                  "descrcorta": "NAVES FABRICACIÓN Y TRANSFORMACIÓN",
+                  "descrlarga": "Naves de fabricación y transformación."
+                },
+                {
+                  "tmresrapid": 7,
+                  "orden": 7,
+                  "descrcorta": "EDIFICIOS INDUSTRIALES EN ALTURA",
+                  "descrlarga": "Edificios industriales en altura"
+                },
+                {
+                  "tmresrapid": 8,
+                  "orden": 8,
+                  "descrcorta": "EDIFICIOS TECNOLÓGICOS",
+                  "descrlarga": "Edificios tecnológicos"
+                },
+                {
+                  "tmresrapid": 9,
+                  "orden": 9,
+                  "descrcorta": "NAVES COMERCIALES",
+                  "descrlarga": "Naves comerciales"
+                },
+                {
+                  "tmresrapid": 10,
+                  "orden": 10,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 2,
+              "orden": 2,
+              "texto": "USO CARACTERÍSTICO",
+              "tmresagrid": "USOCAR",
+              "cajadicion": 1,
+              "tipusoid": "R",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "RESIDENCIAL",
+                  "descrlarga": "El predominante es el residencial."
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "TERCIARIO",
+                  "descrlarga": "El predominante es el terciario."
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "INDUSTRIAL",
+                  "descrlarga": "El predominante es el industrial."
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "TURÍSTICO",
+                  "descrlarga": "El predominante es el turístico."
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "DOTACIONAL",
+                  "descrlarga": "El predominante es el dotacional."
+                },
+                {
+                  "tmresrapid": 6,
+                  "orden": 6,
+                  "descrcorta": "RURAL",
+                  "descrlarga": "El predominante es el agrícola."
+                },
+                {
+                  "tmresrapid": 7,
+                  "orden": 7,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 2,
+              "orden": 2,
+              "texto": "GRADO DE OCUPACIÓN LOCALES",
+              "tmresagrid": "GROCLOC",
+              "cajadicion": 1,
+              "tipusoid": "C",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "ALTO",
+                  "descrlarga": "El grado de ocupación de los locales es alto"
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "MEDIO",
+                  "descrlarga": "El grado de ocupación de los locales es medio"
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "BAJO",
+                  "descrlarga": "El grado de ocupación de los locales es bajo"
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "MUY BAJO",
+                  "descrlarga": "El grado de ocupación de los locales es muy bajo"
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 2,
+              "orden": 2,
+              "texto": "GRADO DE OCUPACION NAVES",
+              "tmresagrid": "GRAOCN",
+              "cajadicion": 1,
+              "tipusoid": "I",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "MUY ALTO",
+                  "descrlarga": "El grado de ocupación de las naves es muy alto"
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "ALTO",
+                  "descrlarga": "El grado de ocupación de las naves es alto"
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "MEDIO",
+                  "descrlarga": "El grado de ocupación de las naves es medio"
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "BAJO",
+                  "descrlarga": "El grado de ocupación de las naves es bajo"
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "MUY BAJO",
+                  "descrlarga": "El grado de ocupación de las naves es muy bajo"
+                },
+                {
+                  "tmresrapid": 6,
+                  "orden": 6,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 3,
+              "orden": 3,
+              "texto": "NIVEL DE RENTA DEL ENTORNO",
+              "tmresagrid": "AGUCAL",
+              "cajadicion": 1,
+              "tipusoid": "R",
+              "respuestas": [
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "ALTO",
+                  "descrlarga": "Se considera alto."
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "MEDIO",
+                  "descrlarga": "Se considera medio."
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "MEDIO-ALTO",
+                  "descrlarga": "Se considera medio-alto."
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "MEDIO-BAJO",
+                  "descrlarga": "Se considera medio-bajo."
+                },
+                {
+                  "tmresrapid": 6,
+                  "orden": 6,
+                  "descrcorta": "BAJO",
+                  "descrlarga": "Se considera bajo."
+                },
+                {
+                  "tmresrapid": 7,
+                  "orden": 7,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 3,
+              "orden": 3,
+              "texto": "TRANSITO DE PEATONES",
+              "tmresagrid": "TRANPEA",
+              "cajadicion": 1,
+              "tipusoid": "C",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "MUY ALTO",
+                  "descrlarga": "Existe un tránsito de peatones muy alto"
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "ALTO",
+                  "descrlarga": "Existe un tránsito de peatones alto"
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "MEDIO",
+                  "descrlarga": "Existe un tránsito de peatones medio"
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "BAJO",
+                  "descrlarga": "Existe un tránsito de peatones bajo"
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "MUY BAJO",
+                  "descrlarga": "Existe un tránsito de peatones muy bajo"
+                },
+                {
+                  "tmresrapid": 6,
+                  "orden": 6,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 3,
+              "orden": 3,
+              "texto": "ACCESIBILIDAD POR CARRETERA",
+              "tmresagrid": "ACCCAR",
+              "cajadicion": 1,
+              "tipusoid": "I",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "DIRECTA POR CARRETERAS DE PRIMER ORDEN",
+                  "descrlarga": "Acceso directo por carreteras de primer orden"
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "INDIRECTA A CARRETERAS DE PRIMER ORDEN",
+                  "descrlarga": "Acceso indirecto por carreteras de primer orden"
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "POR CARRETERAS DE SEGUNDO ORDEN",
+                  "descrlarga": "Acceso por carreteras de segundo orden"
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "POR CARRETERAS DE TERCER ORDEN",
+                  "descrlarga": "Acceso por carreteras de primer orden"
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 4,
+              "orden": 4,
+              "texto": "TRANSITO DE VEHICULOS",
+              "tmresagrid": "TRANVEH",
+              "cajadicion": 1,
+              "tipusoid": "C",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "MUY ALTO",
+                  "descrlarga": "Tránsito de vehículos muy alto"
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "ALTO",
+                  "descrlarga": "Tránsito de vehículos alto"
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "MEDIO",
+                  "descrlarga": "Tránsito de vehículos medio"
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "BAJO",
+                  "descrlarga": "Tránsito de vehículos bajo"
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "MUY BAJO",
+                  "descrlarga": "Tránsito de vehículos muy bajo"
+                },
+                {
+                  "tmresrapid": 6,
+                  "orden": 6,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 4,
+              "orden": 4,
+              "texto": "CARACTERÍSTICAS FÍSICAS INDUSTRIALES NAVE",
+              "tmresagrid": "CARFISIN",
+              "cajadicion": 1,
+              "tipusoid": "I",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "MUY BUENAS",
+                  "descrlarga": "Naves industriales con distribución polivalente"
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "BUENAS",
+                  "descrlarga": "Naves industriales aprovechables"
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "NORMALES",
+                  "descrlarga": "Sin problemas de aprovechamiento industrial"
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "MALAS",
+                  "descrlarga": "Difícil de aprovechar"
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "MUY MALAS",
+                  "descrlarga": "Muy difícil de aprovechar"
+                },
+                {
+                  "tmresrapid": 6,
+                  "orden": 6,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 5,
+              "orden": 5,
+              "texto": "ACCESIBILIDAD",
+              "tmresagrid": "ACCELOC",
+              "cajadicion": 1,
+              "tipusoid": "C",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "MUY BUENA",
+                  "descrlarga": "Zona comercial con muy buena accesibilidad"
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "BUENA",
+                  "descrlarga": "Zona comercial con buena accesibilidad"
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "NORMAL",
+                  "descrlarga": "Zona comercial con accesibilidad media"
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "MALA",
+                  "descrlarga": "Zona comercial con mala accesibilidad"
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "MUY MALA",
+                  "descrlarga": "Zona comercial con muy mala accesibilidad"
+                },
+                {
+                  "tmresrapid": 6,
+                  "orden": 6,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 6,
+              "orden": 6,
+              "texto": "CARACTERÍSTICAS FÍSICAS COMERCIALES LOCAL",
+              "tmresagrid": "CARCOML",
+              "cajadicion": 1,
+              "tipusoid": "C",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "MUY BUENAS",
+                  "descrlarga": "Locales comerciales con distribución polivalente"
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "BUENAS",
+                  "descrlarga": "Locales comerciales aprovechables"
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "NORMALES",
+                  "descrlarga": "Sin problemas de aprovechamiento comercial"
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "MALAS",
+                  "descrlarga": "Difícil de aprovechar"
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "MUY MALAS",
+                  "descrlarga": "Muy difícil de aprovechar"
+                },
+                {
+                  "tmresrapid": 6,
+                  "orden": 6,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tmseccioid": 2,
+          "orden": 2,
+          "etiqueta": "DESARROLLO Y CONSOLIDACION",
+          "tmtiobjeid": 4,
+          "tipusoid": "",
+          "destino_campo": {
+            "tmcampoid": 12,
+            "tabla": "LocEnt",
+            "campo": "RASGOS",
+            "descripcion": "rasgos urbanos"
+          },
+          "objetos": [
+            {
+              "tmobjetoid": 1,
+              "orden": 1,
+              "texto": "DESARROLLO",
+              "tmresagrid": "APAPUB",
+              "cajadicion": 1,
+              "tipusoid": "",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 0,
+                  "descrcorta": "FINALIZADO",
+                  "descrlarga": "Zona con desarrollo finalizado."
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 0,
+                  "descrcorta": "RÁPIDO",
+                  "descrlarga": "Zona de desarrollo rápido."
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 0,
+                  "descrcorta": "LENTO",
+                  "descrlarga": "Zona de desarrollo lento."
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "SIN COMENZAR",
+                  "descrlarga": "Zona sin desarrollar."
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 2,
+              "orden": 2,
+              "texto": "CONSOLIDACIÓN",
+              "tmresagrid": "GRACON",
+              "cajadicion": 1,
+              "tipusoid": "",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "HASTA 25%",
+                  "descrlarga": "El nivel es bajo."
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "26% - 50%",
+                  "descrlarga": "El nivel es medio-bajo."
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "51% - 75%",
+                  "descrlarga": "El nivel es medio-alto."
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "MAS DEL 75%",
+                  "descrlarga": "El nivel es alto."
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 3,
+              "orden": 3,
+              "texto": "ANTIGÜEDAD",
+              "tmresagrid": "ANTIGUO",
+              "cajadicion": 1,
+              "tipusoid": "",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "MENOR DE 10 AÑOS",
+                  "descrlarga": "La media del entorno es inferior a 10 años."
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "MENOR DE 25 AÑOS Y MAYOR DE 10 AÑOS",
+                  "descrlarga": "La media del entorno está entre 10 y 25 años."
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "MENOR DE 50 AÑOS Y MAYOR DE 25 AÑOS",
+                  "descrlarga": "La media del entorno está entre 25 y 50 años."
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "MENOR DE 75 AÑOS Y MAYOR DE 50 AÑOS",
+                  "descrlarga": "La media del entorno está entre 50 y 75 años."
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "MAYOR DE 75 AÑOS",
+                  "descrlarga": "La media del entorno es superior a 75 años."
+                },
+                {
+                  "tmresrapid": 6,
+                  "orden": 6,
+                  "descrcorta": "VARIADA",
+                  "descrlarga": "La media del entorno es variada."
+                },
+                {
+                  "tmresrapid": 7,
+                  "orden": 7,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 4,
+              "orden": 4,
+              "texto": "RENOVACION",
+              "tmresagrid": "VOLOFZ",
+              "cajadicion": 1,
+              "tipusoid": "",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "ALTO",
+                  "descrlarga": "El grado de sustitución de las edificaciones en la zona es alto."
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "MEDIO",
+                  "descrlarga": "El grado de sustitución de las edificaciones en la zona es medio."
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "BAJO",
+                  "descrlarga": "El grado de sustitución de las edificaciones en la zona es bajo."
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "INEXISTENTE",
+                  "descrlarga": "Zona de renovación nula."
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tmseccioid": 3,
+          "orden": 3,
+          "etiqueta": "COMUNICACIONES Y APARCAMIENTO",
+          "tmtiobjeid": 4,
+          "tipusoid": "",
+          "destino_campo": {
+            "tmcampoid": 17,
+            "tabla": "LocEnt",
+            "campo": "COMUNICACI",
+            "descripcion": "Comunicaciones y aparcamiento para la mayoría de sociedades. Para alguna es sólo las comunicaciones y los aparcamientos los describen en equipaciones."
+          },
+          "objetos": [
+            {
+              "tmobjetoid": 1,
+              "orden": 1,
+              "texto": "RED COMUNICACIÓN VIARIA",
+              "tmresagrid": "BLANDN",
+              "cajadicion": 1,
+              "tipusoid": "",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "MÚLTIPLE",
+                  "descrlarga": "Acceso a través de múltiples vías, principales y secundarias."
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "NACIONAL",
+                  "descrlarga": "Acceso a través de red de carreteras nacionales, del estado."
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "COMARCAL",
+                  "descrlarga": "Acceso a través de red de carreteras comarcales, secundarias."
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "LOCAL",
+                  "descrlarga": "Acceso a través de carreteras locales."
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 2,
+              "orden": 2,
+              "texto": "AUTOBUSES",
+              "tmresagrid": "BLANDR",
+              "cajadicion": 1,
+              "tipusoid": "",
+              "respuestas": [
+                {
+                  "tmresrapid": 3,
+                  "orden": 0,
+                  "descrcorta": "URBANOS",
+                  "descrlarga": "Existen líneas regulares de autobuses urbanos."
+                },
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "INTERURBANOS Y URBANOS",
+                  "descrlarga": "Existen líneas regulares de autobuses urbanos e interurbanos."
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "INTERURBANOS",
+                  "descrlarga": "Existen líneas regulares de autobuses interurbanos."
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "INEXISTENTE",
+                  "descrlarga": "Inexistente."
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 3,
+              "orden": 3,
+              "texto": "METRO",
+              "tmresagrid": "BLANDT",
+              "cajadicion": 1,
+              "tipusoid": "",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "SI PRÓXIMA",
+                  "descrlarga": "Estación en el entorno próximo."
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "SI ALEJADA",
+                  "descrlarga": "Estación distante."
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "NO",
+                  "descrlarga": "No existe red en el municipio."
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 4,
+              "orden": 4,
+              "texto": "TRANVÍA",
+              "tmresagrid": "BLANDT",
+              "cajadicion": 1,
+              "tipusoid": "",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "SI PRÓXIMA",
+                  "descrlarga": "Estación en el entorno próximo."
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "SI ALEJADA",
+                  "descrlarga": "Estación distante."
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "NO",
+                  "descrlarga": "No existe red en el municipio."
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 5,
+              "orden": 5,
+              "texto": "FERROCARRIL",
+              "tmresagrid": "BLANDT",
+              "cajadicion": 1,
+              "tipusoid": "",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "SI PRÓXIMA",
+                  "descrlarga": "Estación en el entorno próximo."
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "SI ALEJADA",
+                  "descrlarga": "Estación distante."
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "NO",
+                  "descrlarga": "No existe red en el municipio."
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 6,
+              "orden": 6,
+              "texto": "AEROPUERTO",
+              "tmresagrid": "BLANDP",
+              "cajadicion": 1,
+              "tipusoid": "",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "SI",
+                  "descrlarga": "Sí."
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "NO",
+                  "descrlarga": "No."
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 7,
+              "orden": 7,
+              "texto": "PUERTO MARÍTIMO",
+              "tmresagrid": "BLANDP",
+              "cajadicion": 1,
+              "tipusoid": "",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "SI",
+                  "descrlarga": "Sí."
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "NO",
+                  "descrlarga": "No."
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 8,
+              "orden": 8,
+              "texto": "APARCAMIENTO PÚBLICO",
+              "tmresagrid": "BLANDW",
+              "cajadicion": 1,
+              "tipusoid": "",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "PUBLICO Y PRIVADO",
+                  "descrlarga": "Público y privado en el entorno próximo."
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "PUBLICO",
+                  "descrlarga": "Público en el entorno próximo."
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "PRIVADO",
+                  "descrlarga": "Privado en el entorno próximo."
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "INEXISTENTE",
+                  "descrlarga": "Inexistente."
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 9,
+              "orden": 9,
+              "texto": "OTRAS SERVICIOS COMUNICACIONES",
+              "tmresagrid": "BLANDO",
+              "cajadicion": 1,
+              "tipusoid": "",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "NO",
+                  "descrlarga": "No."
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tmindiceid": "0205",
+      "parent": "0_",
+      "orden": 6,
+      "clave": "INFRAESYEQUIPO",
+      "texto": "Infraestr. y Equipam. Tabuladas",
+      "secciones": [
+        {
+          "tmseccioid": 1,
+          "orden": 1,
+          "etiqueta": "INFRAESTRUCTURAS",
+          "tmtiobjeid": 4,
+          "tipusoid": "",
+          "destino_campo": {
+            "tmcampoid": 13,
+            "tabla": "LocEnt",
+            "campo": "INFRAESTRU",
+            "descripcion": "Conservación e infraestructuras del entorno"
+          },
+          "objetos": [
+            {
+              "tmobjetoid": 1,
+              "orden": 1,
+              "texto": "PAVIMENTACIÓN",
+              "tmresagrid": "BLANCT",
+              "cajadicion": 1,
+              "tipusoid": "",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "PAVIMENTADO",
+                  "descrlarga": "Sí."
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "SIN PAVIMENTAR",
+                  "descrlarga": "No."
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 2,
+              "orden": 2,
+              "texto": "ALCANTARILLADO",
+              "tmresagrid": "BLANCU",
+              "cajadicion": 1,
+              "tipusoid": "",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "RED GENERAL",
+                  "descrlarga": "Existe red general."
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "FOSA SÉPTICA",
+                  "descrlarga": "Existe fosa séptica."
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "NO",
+                  "descrlarga": "No."
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 3,
+              "orden": 3,
+              "texto": "SUMINISTRO DE AGUA",
+              "tmresagrid": "REDCAR",
+              "cajadicion": 1,
+              "tipusoid": "",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "RED GENERAL",
+                  "descrlarga": "Mediante red general."
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "POZOS",
+                  "descrlarga": "A través de pozos."
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "NO",
+                  "descrlarga": "No."
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 4,
+              "orden": 4,
+              "texto": "SUMINISTRO DE LUZ",
+              "tmresagrid": "SUMILUZ",
+              "cajadicion": 1,
+              "tipusoid": "",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "RED GENERAL",
+                  "descrlarga": "Mediante red general."
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "INDIVIDUAL",
+                  "descrlarga": "Generación propia."
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "NO",
+                  "descrlarga": "No."
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 5,
+              "orden": 5,
+              "texto": "GAS CANALIZADO",
+              "tmresagrid": "BLANDC",
+              "cajadicion": 1,
+              "tipusoid": "",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "SI",
+                  "descrlarga": "Existe red general."
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "NO",
+                  "descrlarga": "No."
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 6,
+              "orden": 6,
+              "texto": "SERVICIO TELEFÓNICO",
+              "tmresagrid": "BLANDZ",
+              "cajadicion": 1,
+              "tipusoid": "",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "SI",
+                  "descrlarga": "Sí."
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "NO",
+                  "descrlarga": "No."
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 7,
+              "orden": 7,
+              "texto": "ALUMBRADO PÚBLICO",
+              "tmresagrid": "BLANDH",
+              "cajadicion": 1,
+              "tipusoid": "",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "SUFICIENTE",
+                  "descrlarga": "Se considera suficiente."
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "INSUFICIENTE",
+                  "descrlarga": "Se considera insuficiente."
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "INEXISTENTE",
+                  "descrlarga": "No."
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 8,
+              "orden": 8,
+              "texto": "CONSERVACION INFRAESTRUCTURAS",
+              "tmresagrid": "BLANDL",
+              "cajadicion": 1,
+              "tipusoid": "",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "BUENA",
+                  "descrlarga": "Se estima buena."
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "MEDIANA",
+                  "descrlarga": "Se estima media."
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "DEFICIENTE",
+                  "descrlarga": "Se estima deficiente."
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 9,
+              "orden": 9,
+              "texto": "CALIDAD INFRAESTRUCTURAS",
+              "tmresagrid": "BLANEA",
+              "cajadicion": 1,
+              "tipusoid": "",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "BUENA",
+                  "descrlarga": "Se considera buena."
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 1,
+                  "descrcorta": "DEFICIENTE",
+                  "descrlarga": "Se considera deficiente."
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "MEDIANA",
+                  "descrlarga": "Se considera media."
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tmseccioid": 2,
+          "orden": 2,
+          "etiqueta": "EQUIPAMIENTO",
+          "tmtiobjeid": 4,
+          "tipusoid": "",
+          "destino_campo": {
+            "tmcampoid": 14,
+            "tabla": "LocEnt",
+            "campo": "EQUIPAMIEN",
+            "descripcion": "Equipamientos y servicios"
+          },
+          "objetos": [
+            {
+              "tmobjetoid": 1,
+              "orden": 1,
+              "texto": "ZONAS VERDES",
+              "tmresagrid": "EXIINF",
+              "cajadicion": 1,
+              "tipusoid": "",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "ABUNDANTE",
+                  "descrlarga": "Abundante."
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "SUFICIENTE",
+                  "descrlarga": "Suficiente."
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "INSUFICIENTE",
+                  "descrlarga": "Insuficiente."
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "INEXISTENTE",
+                  "descrlarga": "Inexistentes."
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 2,
+              "orden": 2,
+              "texto": "ESCOLAR",
+              "tmresagrid": "EXIINF",
+              "cajadicion": 1,
+              "tipusoid": "",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "ABUNDANTE",
+                  "descrlarga": "Abundante."
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "SUFICIENTE",
+                  "descrlarga": "Suficiente."
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "INSUFICIENTE",
+                  "descrlarga": "Insuficiente."
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "INEXISTENTE",
+                  "descrlarga": "Inexistentes."
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 3,
+              "orden": 3,
+              "texto": "COMERCIAL",
+              "tmresagrid": "EXIINF",
+              "cajadicion": 1,
+              "tipusoid": "",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "ABUNDANTE",
+                  "descrlarga": "Abundante."
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "SUFICIENTE",
+                  "descrlarga": "Suficiente."
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "INSUFICIENTE",
+                  "descrlarga": "Insuficiente."
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "INEXISTENTE",
+                  "descrlarga": "Inexistentes."
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 4,
+              "orden": 4,
+              "texto": "DEPORTIVO",
+              "tmresagrid": "EXIINF",
+              "cajadicion": 1,
+              "tipusoid": "",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "ABUNDANTE",
+                  "descrlarga": "Abundante."
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "SUFICIENTE",
+                  "descrlarga": "Suficiente."
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "INSUFICIENTE",
+                  "descrlarga": "Insuficiente."
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "INEXISTENTE",
+                  "descrlarga": "Inexistentes."
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 5,
+              "orden": 5,
+              "texto": "ASISTENCIAL",
+              "tmresagrid": "EXIINF",
+              "cajadicion": 1,
+              "tipusoid": "",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "ABUNDANTE",
+                  "descrlarga": "Abundante."
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "SUFICIENTE",
+                  "descrlarga": "Suficiente."
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "INSUFICIENTE",
+                  "descrlarga": "Insuficiente."
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "INEXISTENTE",
+                  "descrlarga": "Inexistentes."
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 6,
+              "orden": 6,
+              "texto": "LÚDICO",
+              "tmresagrid": "EXIINF",
+              "cajadicion": 1,
+              "tipusoid": "",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "ABUNDANTE",
+                  "descrlarga": "Abundante."
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "SUFICIENTE",
+                  "descrlarga": "Suficiente."
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "INSUFICIENTE",
+                  "descrlarga": "Insuficiente."
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "INEXISTENTE",
+                  "descrlarga": "Inexistentes."
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 7,
+              "orden": 7,
+              "texto": "APARCAMIENTO SUPERFICIE",
+              "tmresagrid": "EXIINF",
+              "cajadicion": 1,
+              "tipusoid": "",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "ABUNDANTE",
+                  "descrlarga": "Abundante."
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "SUFICIENTE",
+                  "descrlarga": "Suficiente."
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "INSUFICIENTE",
+                  "descrlarga": "Insuficiente."
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "INEXISTENTE",
+                  "descrlarga": "Inexistentes."
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 8,
+              "orden": 8,
+              "texto": "OTROS EQUIPAMIENTOS",
+              "tmresagrid": "OTROS",
+              "cajadicion": 1,
+              "tipusoid": "",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "NO",
+                  "descrlarga": "No."
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tmindiceid": "0715",
+      "parent": "0_",
+      "orden": 8,
+      "clave": "CARACTERCONSTRU",
+      "texto": "Caracter.construc. Tabuladas",
+      "secciones": [
+        {
+          "tmseccioid": 1,
+          "orden": 1,
+          "etiqueta": "ELEMENTOS FUNDAMENTALES DE LA EDIFICACIÓN",
+          "tmtiobjeid": 4,
+          "tipusoid": "",
+          "destino_campo": {
+            "tmcampoid": 10,
+            "tabla": "gEdifici",
+            "campo": "EdiEstruct",
+            "descripcion": "Estructura del edificio."
+          },
+          "objetos": [
+            {
+              "tmobjetoid": 1,
+              "orden": 1,
+              "texto": "CIMENTACIÓN",
+              "tmresagrid": "CIMENT",
+              "cajadicion": 1,
+              "tipusoid": "",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 0,
+                  "descrcorta": "Se desconoce",
+                  "descrlarga": "Se desconoce"
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 0,
+                  "descrcorta": "Losa",
+                  "descrlarga": "Losa"
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 0,
+                  "descrcorta": "Zapatas Aisladas",
+                  "descrlarga": "Zapata aislada"
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 0,
+                  "descrcorta": "Zapatas Corridas",
+                  "descrlarga": "Zapata corrida"
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 0,
+                  "descrcorta": "Pilotaje",
+                  "descrlarga": "Pilotaje"
+                },
+                {
+                  "tmresrapid": 6,
+                  "orden": 0,
+                  "descrcorta": "Losa/Muro Contención",
+                  "descrlarga": "Losa/muro de contencion"
+                },
+                {
+                  "tmresrapid": 7,
+                  "orden": 0,
+                  "descrcorta": "Zapatas aisladas/Muro Contención",
+                  "descrlarga": "Zapatas aisladas / muro de contencion"
+                },
+                {
+                  "tmresrapid": 8,
+                  "orden": 0,
+                  "descrcorta": "Zapatas Corridas/Muro Contención",
+                  "descrlarga": "Zapatas corridas / muro contencion"
+                },
+                {
+                  "tmresrapid": 9,
+                  "orden": 0,
+                  "descrcorta": "Pilotaje/Muro Contención",
+                  "descrlarga": "Pilotaje / muro contencion"
+                },
+                {
+                  "tmresrapid": 10,
+                  "orden": 0,
+                  "descrcorta": "Pilotaje/Muro Pantalla",
+                  "descrlarga": "Pilotaje / muro pantalla"
+                },
+                {
+                  "tmresrapid": 11,
+                  "orden": 0,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 2,
+              "orden": 2,
+              "texto": "ESTRUCTURA",
+              "tmresagrid": "ESTRUC",
+              "cajadicion": 0,
+              "tipusoid": "",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 0,
+                  "descrcorta": "Solera",
+                  "descrlarga": "Solera"
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 0,
+                  "descrcorta": "Muros de carga",
+                  "descrlarga": "Muros de carga"
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 0,
+                  "descrcorta": "Hormigon Armado",
+                  "descrlarga": "Hormigón Armado"
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 0,
+                  "descrcorta": "Metalica",
+                  "descrlarga": "Metálica"
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 0,
+                  "descrcorta": "Mixta",
+                  "descrlarga": "Mixálica"
+                },
+                {
+                  "tmresrapid": 6,
+                  "orden": 0,
+                  "descrcorta": "Madera",
+                  "descrlarga": "Madálica"
+                },
+                {
+                  "tmresrapid": 7,
+                  "orden": 0,
+                  "descrcorta": "Prefabricada",
+                  "descrlarga": "Preálica"
+                },
+                {
+                  "tmresrapid": 8,
+                  "orden": 0,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 3,
+              "orden": 3,
+              "texto": "CUBIERTA",
+              "tmresagrid": "CUBIER",
+              "cajadicion": 0,
+              "tipusoid": "",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 0,
+                  "descrcorta": "Azotea transitable",
+                  "descrlarga": "Azotea transitable"
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 0,
+                  "descrcorta": "Azotea no transitable",
+                  "descrlarga": "Azotea no transitable"
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 0,
+                  "descrcorta": "cerámica",
+                  "descrlarga": "cerámica"
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 0,
+                  "descrcorta": "Pizarra",
+                  "descrlarga": "Pizarra"
+                },
+                {
+                  "tmresrapid": 8,
+                  "orden": 0,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 5,
+              "orden": 10,
+              "texto": "REVESTIMIENTO EXTERIOR",
+              "tmresagrid": "CEREXT",
+              "cajadicion": 0,
+              "tipusoid": "",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 0,
+                  "descrcorta": "Enfoscado",
+                  "descrlarga": "Enfoscado"
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 0,
+                  "descrcorta": "Aplacado, Piedra artificial",
+                  "descrlarga": "Aplacado, Piedra artificial"
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 0,
+                  "descrcorta": "Aplacado, Mármol",
+                  "descrlarga": "Aplacado, Mármol"
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 0,
+                  "descrcorta": "Aplacado, Granito",
+                  "descrlarga": "Aplacado, Granito"
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 0,
+                  "descrcorta": "Cantería",
+                  "descrlarga": "Cantería"
+                },
+                {
+                  "tmresrapid": 6,
+                  "orden": 0,
+                  "descrcorta": "Cerámica",
+                  "descrlarga": "Cerámica"
+                },
+                {
+                  "tmresrapid": 7,
+                  "orden": 0,
+                  "descrcorta": "Ladrillo visto",
+                  "descrlarga": "Ladrillo visto"
+                },
+                {
+                  "tmresrapid": 8,
+                  "orden": 0,
+                  "descrcorta": "Monocapa",
+                  "descrlarga": "Monocapa"
+                },
+                {
+                  "tmresrapid": 10,
+                  "orden": 0,
+                  "descrcorta": "Muro cortina",
+                  "descrlarga": "Muro cortina."
+                },
+                {
+                  "tmresrapid": 13,
+                  "orden": 0,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tmseccioid": 2,
+          "orden": 2,
+          "etiqueta": "CARPINTERÍA EXTERIOR",
+          "tmtiobjeid": 4,
+          "tipusoid": "",
+          "destino_campo": {
+            "tmcampoid": 15,
+            "tabla": "gDistri",
+            "campo": "CarpintExt",
+            "descripcion": "Carpintería exterior del grupo"
+          },
+          "objetos": [
+            {
+              "tmobjetoid": 1,
+              "orden": 1,
+              "texto": "CARPINTERÍA EXTERIOR",
+              "tmresagrid": "VENTAN",
+              "cajadicion": 1,
+              "tipusoid": "",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 0,
+                  "descrcorta": "Aluminio anodizado",
+                  "descrlarga": "Aluminio anodizado"
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 0,
+                  "descrcorta": "Aluminio lacado",
+                  "descrlarga": "Aluminio lacado"
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 0,
+                  "descrcorta": "Madera",
+                  "descrlarga": "Madera"
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 0,
+                  "descrcorta": "Hierro",
+                  "descrlarga": "Hierro"
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 0,
+                  "descrcorta": "P.V.C",
+                  "descrlarga": "P.V.C."
+                },
+                {
+                  "tmresrapid": 7,
+                  "orden": 0,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tmseccioid": 3,
+          "orden": 3,
+          "etiqueta": "CARPINTERÍA INTERIOR",
+          "tmtiobjeid": 4,
+          "tipusoid": "",
+          "destino_campo": {
+            "tmcampoid": 16,
+            "tabla": "gDistri",
+            "campo": "CarpintInt",
+            "descripcion": "Carpintería Interior del grupo"
+          },
+          "objetos": [
+            {
+              "tmobjetoid": 1,
+              "orden": 1,
+              "texto": "CARPINTERÍA INTERIOR",
+              "tmresagrid": "FACHAD",
+              "cajadicion": 1,
+              "tipusoid": "",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 0,
+                  "descrcorta": "Madera barnizada estándar",
+                  "descrlarga": "Madera barnizada estándar"
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 0,
+                  "descrcorta": "Madera pintada estándar",
+                  "descrlarga": "Madera pintada estándar"
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 0,
+                  "descrcorta": "Madera maciza pintada",
+                  "descrlarga": "Madera maciza pintada"
+                },
+                {
+                  "tmresrapid": 13,
+                  "orden": 0,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tmindiceid": "1255",
+      "parent": "0_",
+      "orden": 11,
+      "clave": "MERCADO",
+      "texto": "Mercado Tabulado",
+      "secciones": [
+        {
+          "tmseccioid": 1,
+          "orden": 1,
+          "etiqueta": "OFERTA",
+          "tmtiobjeid": 4,
+          "tipusoid": "",
+          "destino_campo": {
+            "tmcampoid": 4,
+            "tabla": "Observ",
+            "campo": "Oferta",
+            "descripcion": "Oferta de mercado"
+          },
+          "objetos": [
+            {
+              "tmobjetoid": 1,
+              "orden": 1,
+              "texto": "TIPO DE OFERTA EXISTENTE",
+              "tmresagrid": "OCULAB",
+              "cajadicion": 1,
+              "tipusoid": "",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "MERCADO PRIMARIO",
+                  "descrlarga": "Predomina el mercado primario."
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "MERCADO SECUNDARIO",
+                  "descrlarga": "Predomina el mercado secundario."
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "MERCADO PRIMARIO Y SECUNDARIO",
+                  "descrlarga": "Mercado primario y secundario."
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "INEXISTENTE",
+                  "descrlarga": "Inexistente."
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 2,
+              "orden": 2,
+              "texto": "VOLUMEN DE LA OFERTA",
+              "tmresagrid": "PUERTQ",
+              "cajadicion": 1,
+              "tipusoid": "",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "ALTA",
+                  "descrlarga": "Alta en el entorno próximo."
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 1,
+                  "descrcorta": "BAJA",
+                  "descrlarga": "Baja en el entorno próximo."
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "MEDIA-ALTA",
+                  "descrlarga": "Media-alta en el entorno próximo."
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "MEDIA",
+                  "descrlarga": "Media en el entorno próximo."
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "MEDIA-BAJA",
+                  "descrlarga": "Media-baja en el entorno próximo."
+                },
+                {
+                  "tmresrapid": 6,
+                  "orden": 6,
+                  "descrcorta": "INEXISTENTE",
+                  "descrlarga": "Inexistente en el entorno próximo."
+                },
+                {
+                  "tmresrapid": 7,
+                  "orden": 7,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 3,
+              "orden": 3,
+              "texto": "EVOLUCIÓN DE LA OFERTA",
+              "tmresagrid": "NIVEQU",
+              "cajadicion": 1,
+              "tipusoid": "",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "CRECIENTE",
+                  "descrlarga": "Tendencia creciente."
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "ESTABLE",
+                  "descrlarga": "Tendencia estable."
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "DECRECIENTE",
+                  "descrlarga": "Tendencia decreciente."
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 4,
+              "orden": 4,
+              "texto": "CONCORDANCIA OFERTA/INMUEBLE VALORADO",
+              "tmresagrid": "MEGAFO",
+              "cajadicion": 1,
+              "tipusoid": "",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "ALTA",
+                  "descrlarga": "Alta."
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "MEDIA-ALTA",
+                  "descrlarga": "Media-alta."
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "MEDIA",
+                  "descrlarga": "Media."
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "MEDIA-BAJA",
+                  "descrlarga": "Media-baja."
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "BAJA",
+                  "descrlarga": "Baja."
+                },
+                {
+                  "tmresrapid": 6,
+                  "orden": 6,
+                  "descrcorta": "INEXISTENTE",
+                  "descrlarga": "Inexistente."
+                },
+                {
+                  "tmresrapid": 7,
+                  "orden": 7,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tmseccioid": 2,
+          "orden": 2,
+          "etiqueta": "DEMANDA",
+          "tmtiobjeid": 4,
+          "tipusoid": "",
+          "destino_campo": {
+            "tmcampoid": 5,
+            "tabla": "Observ",
+            "campo": "Demanda",
+            "descripcion": "Demanda de mercado"
+          },
+          "objetos": [
+            {
+              "tmobjetoid": 1,
+              "orden": 1,
+              "texto": "TIPO DE DEMANDA EXISTENTE",
+              "tmresagrid": "OCULAB",
+              "cajadicion": 1,
+              "tipusoid": "",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "MERCADO PRIMARIO",
+                  "descrlarga": "Predomina el mercado primario."
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "MERCADO SECUNDARIO",
+                  "descrlarga": "Predomina el mercado secundario."
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "MERCADO PRIMARIO Y SECUNDARIO",
+                  "descrlarga": "Mercado primario y secundario."
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "INEXISTENTE",
+                  "descrlarga": "Inexistente."
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 2,
+              "orden": 2,
+              "texto": "VOLUMEN DE LA DEMANDA",
+              "tmresagrid": "PUERTQ",
+              "cajadicion": 1,
+              "tipusoid": "",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "ALTA",
+                  "descrlarga": "Alta en el entorno próximo."
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 1,
+                  "descrcorta": "BAJA",
+                  "descrlarga": "Baja en el entorno próximo."
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "MEDIA-ALTA",
+                  "descrlarga": "Media-alta en el entorno próximo."
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "MEDIA",
+                  "descrlarga": "Media en el entorno próximo."
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "MEDIA-BAJA",
+                  "descrlarga": "Media-baja en el entorno próximo."
+                },
+                {
+                  "tmresrapid": 6,
+                  "orden": 6,
+                  "descrcorta": "INEXISTENTE",
+                  "descrlarga": "Inexistente en el entorno próximo."
+                },
+                {
+                  "tmresrapid": 7,
+                  "orden": 7,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 3,
+              "orden": 3,
+              "texto": "EVOLUCION DE LA DEMANDA. RITMO DE VENTAS",
+              "tmresagrid": "NIVEQU",
+              "cajadicion": 1,
+              "tipusoid": "",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "CRECIENTE",
+                  "descrlarga": "Tendencia creciente."
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "ESTABLE",
+                  "descrlarga": "Tendencia estable."
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "DECRECIENTE",
+                  "descrlarga": "Tendencia decreciente."
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 4,
+              "orden": 4,
+              "texto": "CONCORDANCIA DEMANDA/INMUEBLE VALORADO",
+              "tmresagrid": "MEGAFO",
+              "cajadicion": 1,
+              "tipusoid": "",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "ALTA",
+                  "descrlarga": "Alta."
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "MEDIA-ALTA",
+                  "descrlarga": "Media-alta."
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "MEDIA",
+                  "descrlarga": "Media."
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "MEDIA-BAJA",
+                  "descrlarga": "Media-baja."
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "BAJA",
+                  "descrlarga": "Baja."
+                },
+                {
+                  "tmresrapid": 6,
+                  "orden": 6,
+                  "descrcorta": "INEXISTENTE",
+                  "descrlarga": "Inexistente."
+                },
+                {
+                  "tmresrapid": 7,
+                  "orden": 7,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 5,
+              "orden": 5,
+              "texto": "TIEMPO DE COMERCIALIZACIÓN",
+              "tmresagrid": "REDCARREZP",
+              "cajadicion": 1,
+              "tipusoid": "",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "INMEDIATO (menos de 1 mes)",
+                  "descrlarga": "Se estima inmediato."
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "MUY CORTO (menos de 3 meses)",
+                  "descrlarga": "Se estima muy corto."
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "CORTO (entre 3 y 6 meses)",
+                  "descrlarga": "Se estima corto."
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "MEDIO (entre 6 y 9 meses)",
+                  "descrlarga": "Se estima medio."
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "LARGO (entre 9 y 12 meses)",
+                  "descrlarga": "Se estima largo."
+                },
+                {
+                  "tmresrapid": 6,
+                  "orden": 6,
+                  "descrcorta": "MUY LARGO (más de 12 meses)",
+                  "descrlarga": "Se estima muy largo."
+                },
+                {
+                  "tmresrapid": 7,
+                  "orden": 7,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tmseccioid": 3,
+          "orden": 3,
+          "etiqueta": "EXPECTATIVAS DE OFERTA-DEMANDA Y REVALORIZACIÓN",
+          "tmtiobjeid": 4,
+          "tipusoid": "",
+          "destino_campo": {
+            "tmcampoid": 6,
+            "tabla": "Observ",
+            "campo": "Expectativ",
+            "descripcion": "Expectativas del mercado"
+          },
+          "objetos": [
+            {
+              "tmobjetoid": 1,
+              "orden": 1,
+              "texto": "RELACIÓN OFERTA/DEMANDA",
+              "tmresagrid": "REDFES",
+              "cajadicion": 1,
+              "tipusoid": "",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "SOBRE OFERTA",
+                  "descrlarga": "Actualmente existe sobre oferta."
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "PREDOMINIO OFERTA",
+                  "descrlarga": "Actualmente existe más oferta que demanda."
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "EQUILIBRADA",
+                  "descrlarga": "Actualmente equilibrada."
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "SOBRE DEMANDA",
+                  "descrlarga": "Actualmente existe sobre demanda."
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "PREDOMINIO DEMANDA",
+                  "descrlarga": "Actualmente existe más demanda que oferta."
+                },
+                {
+                  "tmresrapid": 6,
+                  "orden": 6,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 2,
+              "orden": 2,
+              "texto": "REVALORIZACION",
+              "tmresagrid": "REDFET",
+              "cajadicion": 1,
+              "tipusoid": "",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "ALTA EXPECTATIVA DE REVALORIZACION",
+                  "descrlarga": "Expectativa muy alta, con incrementos interanuales superiores al IPC."
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "EXISTE EXPECTATIVA DE REVALORIZACIONValores más frecuentes xxxx €/m2 y xxxx €/m2 (especificar)",
+                  "descrlarga": "Expectativa alta, con incrementos interanuales superiores al IPC."
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "REVALORIZACION ACORDE A VARIACIÓN IPC",
+                  "descrlarga": "Expectativa media, acorde a la variación del IPC."
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "BAJA EXPECTATIVA DE REVALORIZACION",
+                  "descrlarga": "Expectativa baja."
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "NO EXISTE EXPECTATIVA DE REVALORIZACION",
+                  "descrlarga": "Expectativa nula."
+                },
+                {
+                  "tmresrapid": 6,
+                  "orden": 6,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 3,
+              "orden": 3,
+              "texto": "PREVISIÓN EVOLUCIÓN DE MERCADO",
+              "tmresagrid": "PREVEVOL",
+              "cajadicion": 1,
+              "tipusoid": "",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "ALCISTA",
+                  "descrlarga": "Mercado con tendencia alcista."
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "LIGERAMENTE ALCISTA",
+                  "descrlarga": "Mercado con tendencia ligeramente alcista."
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "ESTABLE",
+                  "descrlarga": "Mercado estable."
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "BAJISTA",
+                  "descrlarga": "Mercado con tendencia bajista."
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "MUY BAJISTA",
+                  "descrlarga": "Mercado con tendencia muy bajista."
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 4,
+              "orden": 4,
+              "texto": "DESVIACIÓN TIPOLÓGICA SOBRE LA MEDIA",
+              "tmresagrid": "DESVTIP",
+              "cajadicion": 1,
+              "tipusoid": "",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "PREDOMINANTE EN ENTORNO",
+                  "descrlarga": "La tipolgía y características del inmueble valorado es la predominante en el entorno."
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "PEQUEÑAS VENTAJAS",
+                  "descrlarga": "La tipolgía y características del inmueble valorado presenta pequeñas ventajas respecto a la predominante en el entorno."
+                },
+                {
+                  "tmresrapid": 3,
+                  "orden": 3,
+                  "descrcorta": "GRANDES VENTAJAS",
+                  "descrlarga": "La tipolgía y características del inmueble valorado presenta grandes ventajas respecto a la predominante en el entorno."
+                },
+                {
+                  "tmresrapid": 4,
+                  "orden": 4,
+                  "descrcorta": "PEQUEÑAS DESVENTAJAS",
+                  "descrlarga": "La tipolgía y características del inmueble valorado presenta pequeñas desventajas respecto a la predominante en el entorno."
+                },
+                {
+                  "tmresrapid": 5,
+                  "orden": 5,
+                  "descrcorta": "GRANDES DESVENTAJAS",
+                  "descrlarga": "La tipolgía y características del inmueble valorado presenta grandes desventajas respecto a la predominante en el entorno."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tmseccioid": 4,
+          "orden": 4,
+          "etiqueta": "INTERVALOS DE PRECIOS",
+          "tmtiobjeid": 2,
+          "tipusoid": "",
+          "destino_campo": {
+            "tmcampoid": 7,
+            "tabla": "Observ",
+            "campo": "PreciosVen",
+            "descripcion": "Precios de venta O precios de venta al contado. Información de Mercado."
+          },
+          "objetos": [
+            {
+              "tmobjetoid": 1,
+              "orden": 1,
+              "texto": "INTERVALOS DE PRECIOS UNITARIOS VENTA",
+              "tmresagrid": "NIVEQX",
+              "cajadicion": 1,
+              "tipusoid": "",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "Entre - €/m2 y €/m2 (especificar)",
+                  "descrlarga": ""
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            },
+            {
+              "tmobjetoid": 2,
+              "orden": 2,
+              "texto": "INTERVALOS DE PRECIOS UNITARIOS RENTA",
+              "tmresagrid": "NIVEQX",
+              "cajadicion": 1,
+              "tipusoid": "",
+              "respuestas": [
+                {
+                  "tmresrapid": 1,
+                  "orden": 1,
+                  "descrcorta": "Entre - €/m2 y €/m2 (especificar)",
+                  "descrlarga": ""
+                },
+                {
+                  "tmresrapid": 2,
+                  "orden": 2,
+                  "descrcorta": "OTROS (especificar)",
+                  "descrlarga": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,506 @@
+[
+  {
+    "id": 10000,
+    "codigo": "[DUE3][A2]",
+    "cautela": "DUE",
+    "desc": "Documentación flujos de caja explotación. En ILEEs: no se ha dispuesto de documentos necesarios para calcular los flujos de caja de la explotación."
+  },
+  {
+    "id": 10001,
+    "codigo": "[DUE4][A2]",
+    "cautela": "DUE",
+    "desc": "Documentación flujos de caja explotación. En FINCAS RÚSTICAS: no se ha dispuesto de documentos necesarios para calcular los flujos de caja de la explotación."
+  },
+  {
+    "id": 10002,
+    "codigo": "[DUE5][A2]",
+    "cautela": "DUE",
+    "desc": "Estatutos de la comunidad de propietarios. En LOCALES y ELEMENTOS diferentes de viviendas y plazas de garaje en régimen de división horizontal: No dispuesto Estatutos Comunidad/Certificación del Admin"
+  },
+  {
+    "id": 10003,
+    "codigo": "[DUE7][A1]",
+    "cautela": "DUE",
+    "desc": "Cédula úrbanística. En TERRENOS/EDIFICIOS EN PROYECTO: no se ha dispuesto de Cédula Urbanística,pero sí de documentación urbanística que determine Clase de suelo/Aprovechamiento urbanístico"
+  },
+  {
+    "id": 10004,
+    "codigo": "[DUE9][A2]",
+    "cautela": "DUE",
+    "desc": "Régimen de protección arquitectónica. INMUEBLES DISTINTOS A EDIFICIOS COMPLETOS Y LOCALES: No ha sido posible comprobar el régimen de protección arquitectónica del inmueble."
+  },
+  {
+    "id": 10005,
+    "codigo": "[DPO4][A3]",
+    "cautela": "DPO",
+    "desc": "Régimen de protección arquitectónica. Inmuebles EN CONSTRUCCIÓN: se ha dispuesto de licencia de obra o autorización administrativa con condicionantes."
+  },
+  {
+    "id": 10006,
+    "codigo": "[DPO6][A1]",
+    "cautela": "DPO",
+    "desc": "No aportación de certificado De La D.f. Inmuebles EN CONSTRUCCIÓN: No se ha dispuesto de Certificación de Obra firmada por la Dirección Facultativa."
+  },
+  {
+    "id": 10007,
+    "codigo": "[DPO7][A1]",
+    "cautela": "DPO",
+    "desc": "No aportación de contrato de ejecución.Inmuebles EN CONSTRUCCIÓN: no se ha dispuesto de contrato de ejecución de obra."
+  },
+  {
+    "id": 10008,
+    "codigo": "[DPO8][A1]",
+    "cautela": "DPO",
+    "desc": "No aportación de presupuesto Contrata.Inmuebles EN CONSTRUCCIÓN: No se ha dispuesto de presupuesto de contrata."
+  },
+  {
+    "id": 10010,
+    "codigo": "[ODC2][A1]",
+    "cautela": "ODC",
+    "desc": "Cédula de Calificación. Se valora un inmueble sometido a protección pública, del que se conocen tanto el módulo de VML como la duración de la protección, si bien no se ha dispuesto de Cédula de Califi"
+  },
+  {
+    "id": 10011,
+    "codigo": "[ODC3][A1]",
+    "cautela": "ODC",
+    "desc": "No correspondencia catastral.Al realizar las comprobaciones, no se dispone de documentación catastral, bien por no poder descargar ficha catastral en Of.Virt. Catastro, o el área geográfica/elemento n"
+  },
+  {
+    "id": 10012,
+    "codigo": "[ODC4][A1]",
+    "cautela": "ODC",
+    "desc": "No aportación de Seguro Decenal.Se valora un EDIFICIO cuyo uso principal es el de VIVIENDA: no se ha dispuesto de póliza del seguro decenal."
+  },
+  {
+    "id": 10013,
+    "codigo": "[DIF1][A1]",
+    "cautela": "DIF",
+    "desc": "Existen discrepancias entre la dirección, superficie o realidad física del inmueble y su descripción registral y/o catastral que no inducen dudas ni afectan al valor"
+  },
+  {
+    "id": 10014,
+    "codigo": "[DIF2][A1]",
+    "cautela": "DIF",
+    "desc": "Discrepancias con lo registrado. Declaraciones de obra nueva o ampliaciones de inmuebles no inscritas que no contradicen la normativa urbanística ni generan dudas de identificación."
+  },
+  {
+    "id": 10015,
+    "codigo": "[DIF3][A1]",
+    "cautela": "DIF",
+    "desc": "No correspondencia catastral.La referencia catastral de un elemento construido es la del terreno (falta de actualización de los datos catastrales)."
+  },
+  {
+    "id": 10016,
+    "codigo": "[URB1][A2]",
+    "cautela": "URB",
+    "desc": "Fuera de ordenación relativo.El inmueble no cumple la normativa urbanística vigente, no ha transcurrido aún el tiempo fijado para la posible apertura de expediente de infracción urbanística, no se pre"
+  },
+  {
+    "id": 10017,
+    "codigo": "[URB2][A2]",
+    "cautela": "URB",
+    "desc": "Fuera de ordenación relativo. El inmueble se construyó en contra de la normativa vigente, pero ha trascurrido el periodo fijado por la Comunidad Autónoma sin abrirle exped. infracción urbanística."
+  },
+  {
+    "id": 10018,
+    "codigo": "[URB3][A1]",
+    "cautela": "URB",
+    "desc": "Expropiación forzosa. Inmueble Sujeto a expropiación forzosa por: Procedimiento de expropiación, Instrumento urbanístico, Resolución administrativa,Plazos y deberes inherentes al proceso de urbanizaci"
+  },
+  {
+    "id": 10019,
+    "codigo": "[URB4][A3]",
+    "cautela": "URB",
+    "desc": "Terrenos e inmuebles en proyecto y construcción: han vencido los plazos de urbanización/edificación sin que se haya incoado expediente de incumplimiento"
+  },
+  {
+    "id": 10020,
+    "codigo": "[OTR1][A1]",
+    "cautela": "OTR",
+    "desc": "Fuera de ordenación iscrito.FINALIDAD GARANTÍA HIPOTECARIA: En la documentación registral del inmueble figura inscrita la condición de fuera de ordenación del mismo."
+  },
+  {
+    "id": 10021,
+    "codigo": "[OTR3][A1]",
+    "cautela": "OTR",
+    "desc": "Métodos de valoración. En la valoración se han utilizado métodos diferentes de los indicados en el artículo 15.1 de la Orden ECO 805/2003."
+  },
+  {
+    "id": 10022,
+    "codigo": "[OTR4][A1]",
+    "cautela": "OTR",
+    "desc": "Adv. informativa. En Valoraciones Intermedias de Obra"
+  },
+  {
+    "id": 10023,
+    "codigo": "[OTR5][A1]",
+    "cautela": "OTR",
+    "desc": "Adv. informativa. Se valora una finca registral completa, la cual pertenece a distintos titulares en participaciones proindivisas."
+  },
+  {
+    "id": 10024,
+    "codigo": "[OTR6][A1]",
+    "cautela": "OTR",
+    "desc": "Adv. informativa. Se valora una participación proindivisa de una finca registral, puesto que dicha participación corresponde a un elemento funcional independiente."
+  },
+  {
+    "id": 10025,
+    "codigo": "[OTR7][A1]",
+    "cautela": "OTR",
+    "desc": "Adv. informativa. Se valora el pleno dominio de una finca registral en la que existen distintos titulares sobre los derechos integrantes del dominio (nuda propiedad, usufructo, etc)."
+  },
+  {
+    "id": 10026,
+    "codigo": "[OTR8][A1]",
+    "cautela": "OTR",
+    "desc": "Advertencia informativa. Se ha valorado la finca registral considerando una hipótesis prudente desfavorable en relación con algún aspecto que no ha podido ser comprobado fehacientemente acreditado:"
+  },
+  {
+    "id": 10027,
+    "codigo": "[OTRX][A1]",
+    "cautela": "OTR",
+    "desc": "Otras advertencias. No afecta al valor de tasación."
+  },
+  {
+    "id": 10028,
+    "codigo": "[OTRX][A2]",
+    "cautela": "OTR",
+    "desc": "Otras advertencias. Efecto no cuantificable"
+  },
+  {
+    "id": 10029,
+    "codigo": "[OTRX][A3]",
+    "cautela": "OTR",
+    "desc": "Otras advertencias. Efecto cuantificable"
+  },
+  {
+    "id": 10030,
+    "codigo": "[OTRX][X]",
+    "cautela": "OTR",
+    "desc": "Otras circunstancias que motivan la emisión de una advertencia no tipificada."
+  },
+  {
+    "id": 10031,
+    "codigo": "[ODC1][A2]",
+    "cautela": "ODC",
+    "desc": "Régimen de protección pública.Conociendo que el inmueble está sometido a algún tipo de protección pública, no ha sido posible comprobar el módulo o la duración de la misma al no haberse dispuesto de C"
+  },
+  {
+    "id": 10032,
+    "codigo": "[ODC7][A3]",
+    "cautela": "ODC",
+    "desc": "No comprobación urbanística.TERRENOS: Han vencido los plazos para el cumplimiento de los deberes de urbanización o de edificación del suelo y no se ha podido comprobar la existencia de procedimiento d"
+  },
+  {
+    "id": 10033,
+    "codigo": "[MER3][A1]",
+    "cautela": "MER",
+    "desc": "COVID19. Confinamiento por pandemia.Informes de tasación realizados en situación de mercado excepcional por alerta sanitaria del COVID-19."
+  },
+  {
+    "id": 10034,
+    "codigo": "[CP2][A2]",
+    "cautela": "CP",
+    "desc": "Teniendo como finalidad la 2B, 2C o 2D, o CBE 4/2017, no se ha tenido acceso al interior del inmueble"
+  },
+  {
+    "id": 10035,
+    "codigo": "[MER1][A1]",
+    "cautela": "MER",
+    "desc": "Advertencia específica derivada del artículo 12.3 de la Orden ECO 805/2003 / ECM 2025, sobre previsión de caídas significativas y duraderas del valor de tasación."
+  },
+  {
+    "id": 10036,
+    "codigo": "[MER2][A1]",
+    "cautela": "MER",
+    "desc": "[SIN MER1]Advertencia específica derivada del artículo 12.1 de la Orden ECO 805/2003  / ECM 2025, sobre caídas significativas y duraderas experimentadas por los mercados locales en los últimos 10 años"
+  },
+  {
+    "id": 10037,
+    "codigo": "[DR4][A2]",
+    "cautela": "DR",
+    "desc": "Documentación registral de fincas independientes que se deben agrupar. Se valoran dos o más fincas registrales que conforman una única unidad funcional."
+  },
+  {
+    "id": 10038,
+    "codigo": "[DR5][A2]",
+    "cautela": "DR",
+    "desc": "Documentación registral de fincas independientes que se deben agrupar. Se valoran dos o más fincas registrales colindantes,sin que sea posible determinar la configuración de linderos de cada una de el"
+  },
+  {
+    "id": 10039,
+    "codigo": "[DR6][A2]",
+    "cautela": "DR",
+    "desc": "Documentación registral de fincas independientes que se deben agrupar. Se valoran dos o más fincas registrales para las que la suma de valores individuales es inferior al valor como conjunto."
+  },
+  {
+    "id": 10040,
+    "codigo": "[DR7][A2]",
+    "cautela": "DR",
+    "desc": "Documentación registral de fincas independientes que se deben agrupar. Se produce cualquier otra situación no descrita en los supuestos anteriores, y en la que las fincas deban agruparse registralment"
+  },
+  {
+    "id": 10041,
+    "codigo": "[OTRX][X] CIRC",
+    "cautela": "OTR",
+    "desc": "Se advierte que el valor adoptado en este informe de valoración se ha calculado desde la descripción registral y catastral del inmueble y la visita exterior efectuada, al no haberse facilitado el ..."
+  },
+  {
+    "id": 10042,
+    "codigo": "OTRXA1",
+    "cautela": "",
+    "desc": "KB93A1. Inscripción del inmueble y de la división horizontal. Advertencia a que activo sea inscrito en el R.P. o la D.H. del edificio."
+  },
+  {
+    "id": 10043,
+    "codigo": "OTRXA2",
+    "cautela": "",
+    "desc": "KB95A2.Activos con régimen de protección pública sin determinar. Se advierte que no se ha podido comprobar si el inmueble valorado está sujeto a algún régimen de protección pública."
+  },
+  {
+    "id": 10044,
+    "codigo": "OTRXA2",
+    "cautela": "",
+    "desc": "KB96A2. Suelos con cargas urbanísticas. Tasaciones de suelos en las que se advierta la no consideración de cargas urbanísticas en las que no se tiene constancia de que se haya producido su liquidación"
+  },
+  {
+    "id": 10045,
+    "codigo": "[CP4][A1]",
+    "cautela": "CP",
+    "desc": "El periodo transcurrido entre la fecha de la última inspección ocular y la fecha de emisión de la tasación es de más de dos meses (y menos de seis)"
+  },
+  {
+    "id": 10046,
+    "codigo": "[DPO9][A1]",
+    "cautela": "DPO",
+    "desc": "Licencia de obras. Inmuebles EN PROYECTO: No se ha dispuesto de licencia de obra"
+  },
+  {
+    "id": 10047,
+    "codigo": "[DPO11][A2]",
+    "cautela": "DPO",
+    "desc": "En lugar de Título/Licencia de Primera Ocupación, se ha dispuesto de Declaración Responsable presentada por el promotor y no han transcurrido aun 6 meses desde su presentación"
+  },
+  {
+    "id": 10048,
+    "codigo": "[MER2][A1]",
+    "cautela": "MER",
+    "desc": "[CON MER1]Advertencia específica derivada del artículo 12.1 de la Orden ECO 805/2003 / ECM 2025, sobre caídas significativas y duraderas experimentadas por los mercados locales en los últimos 10 años."
+  },
+  {
+    "id": 10049,
+    "codigo": "[ADV51][A1]",
+    "cautela": "ADV",
+    "desc": "DPO51 Por dudas en cuanto a la legalidad de la obra realizada por ausencia de documentación relativa al proyecto o la obra"
+  },
+  {
+    "id": 10050,
+    "codigo": "[ADV51][A2]",
+    "cautela": "ADV",
+    "desc": "DUE51 Por dudas generadas por la ausencia de documentación relativa al uso o explotación del inmueble"
+  },
+  {
+    "id": 10051,
+    "codigo": "[ADV51][A2]",
+    "cautela": "ADV",
+    "desc": "ODC51 Por dudas generadas por la ausencia de algún otro tipo de documentación o comprobación"
+  },
+  {
+    "id": 10052,
+    "codigo": "[ADV51][A1]",
+    "cautela": "ADV",
+    "desc": "DR51 Por dudas generadas por la ausencia de documentación registral adecuada o suficiente"
+  },
+  {
+    "id": 10053,
+    "codigo": "[ADV51][A2]",
+    "cautela": "ADV",
+    "desc": "URB51 Por dudas en cuanto a la situación urbanística"
+  },
+  {
+    "id": 10054,
+    "codigo": "[ADV51][A1]",
+    "cautela": "ADV",
+    "desc": "OTR51 Por dudas generadas por otros motivos no encuadrados en el resto de categorías. No afecta al valor."
+  },
+  {
+    "id": 10055,
+    "codigo": "[ADV51][A2]",
+    "cautela": "ADV",
+    "desc": "OTR51 Por dudas generadas por otros motivos no encuadrados en el resto de categorías. Efecto no cuantificable"
+  },
+  {
+    "id": 10056,
+    "codigo": "[ADV51][A3]",
+    "cautela": "ADV",
+    "desc": "OTR51 Por dudas generadas por otros motivos no encuadrados en el resto de categorías. Efecto cuantificable"
+  },
+  {
+    "id": 10057,
+    "codigo": "OTR51A1",
+    "cautela": "OTR",
+    "desc": "Actualización de expediente"
+  },
+  {
+    "id": 10058,
+    "codigo": "[MER3][A1]",
+    "cautela": "MER",
+    "desc": "DANA24. Informes de tasación realizados en situación de mercado excepcional."
+  },
+  {
+    "id": 10059,
+    "codigo": "[DPO12][A2]",
+    "cautela": "DPO",
+    "desc": "Se ha dispuesto de autorización administrativa (Licecia Básica). Alcanzado límite previsto deberá aportar licencia urbanística."
+  },
+  {
+    "id": 10061,
+    "codigo": "[ODC9][A1]",
+    "cautela": "ODC",
+    "desc": "Se ADVIERTE que no se ha aportado el certificado de eficiencia energética"
+  },
+  {
+    "id": 30100,
+    "codigo": "[ID51][A1]",
+    "cautela": "ID",
+    "desc": "Advertencia libre por Identificación. No afecta al valor de tasación."
+  },
+  {
+    "id": 30101,
+    "codigo": "[ID51][A2]",
+    "cautela": "ID",
+    "desc": "Advertencia libre por Identificación. Efecto no cuantificable."
+  },
+  {
+    "id": 30102,
+    "codigo": "[ID51][A3]",
+    "cautela": "ID",
+    "desc": "Advertencia libre por Identificación. Efecto cuantificable."
+  },
+  {
+    "id": 30103,
+    "codigo": "[CP51][A1]",
+    "cautela": "CP",
+    "desc": "Advertencia libre por Comprobaciones. No afecta al valor de tasación."
+  },
+  {
+    "id": 30104,
+    "codigo": "[CP51][A2]",
+    "cautela": "CP",
+    "desc": "Advertencia libre por Comprobaciones. Efecto no cuantificable."
+  },
+  {
+    "id": 30105,
+    "codigo": "[CP51][A3]",
+    "cautela": "CP",
+    "desc": "Advertencia libre por Comprobaciones. Efecto cuantificable."
+  },
+  {
+    "id": 30106,
+    "codigo": "[DIF51][A1]",
+    "cautela": "DIF",
+    "desc": "Advertencia libre por  por Diferencias realidad observada y documentación. No afecta al valor de tasación."
+  },
+  {
+    "id": 30107,
+    "codigo": "[DIF51][A2]",
+    "cautela": "DIF",
+    "desc": "Advertencia libre por  por Diferencias realidad observada y documentación. Efecto no cuantificable."
+  },
+  {
+    "id": 30108,
+    "codigo": "[DIF51][A3]",
+    "cautela": "DIF",
+    "desc": "Advertencia libre por  por Diferencias realidad observada y documentación. Efecto cuantificable."
+  },
+  {
+    "id": 30206,
+    "codigo": "[DUE1.4][A1]",
+    "cautela": "DUE",
+    "desc": "ALQUILER SIN CONTRATO. Con documento firmado obligando al ocupante a abandonarlo en el momento que el propietario lo requiera"
+  },
+  {
+    "id": 30208,
+    "codigo": "[OTR8][A1]",
+    "cautela": "DUE",
+    "desc": "VALORACIÓN MÁS PRUDENTE. TERRENOS. SIN documentación urbanística oficial y se valora SIN aprovechamiento urbanístico"
+  },
+  {
+    "id": 30211,
+    "codigo": "[DPO1.1][A2]",
+    "cautela": "DPO",
+    "desc": "TODAS LAS FINALIDADES. En inmuebles en PROYECTO donde se ha dispuesto únicamente de Proyecto Básico Visado"
+  },
+  {
+    "id": 30220,
+    "codigo": "[ODC2.1][A1]",
+    "cautela": "ODC",
+    "desc": "VPO. Registralmente consta como protegido, pero actualmente es libre de venta y renta"
+  },
+  {
+    "id": 30225,
+    "codigo": "[DIF1.1][A1]",
+    "cautela": "DIF",
+    "desc": "DISCREPANCIAS. Caso concreto LINDEROS"
+  },
+  {
+    "id": 30226,
+    "codigo": "[DIF1.2][A1]",
+    "cautela": "DIF",
+    "desc": "DISCREPANCIAS. Caso concreto LINDEROS PERSONAS FÍSICAS"
+  },
+  {
+    "id": 30227,
+    "codigo": "[DIF1.3][A1]",
+    "cautela": "DIF",
+    "desc": "DISCREPANCIAS. Caso concreto NO ESTÁ DESCRITOS LOS LINDEROS"
+  },
+  {
+    "id": 30228,
+    "codigo": "[DIF1.4][A1]",
+    "cautela": "DIF",
+    "desc": "TODAS LAS FINALIDADES. Anexos visitados sin identificación documental clara. NO SE VALORAN principio de prudencia"
+  },
+  {
+    "id": 30229,
+    "codigo": "[DIF2.1][A3]",
+    "cautela": "DIF",
+    "desc": "DISCREPANCIAS SUPERFICIE. Declaraciones de obra nueva o ampliaciones de inmuebles no inscritas que no se valoran"
+  },
+  {
+    "id": 30230,
+    "codigo": "[DIF2.2][A3]",
+    "cautela": "DIF",
+    "desc": "DISCREPANCIAS SUPERFICIE. Declaraciones de obra nueva o ampliaciones de inmuebles no inscritas que no se valoran por contradecir la normativa"
+  },
+  {
+    "id": 30231,
+    "codigo": "[URB1.1][A2]",
+    "cautela": "URB",
+    "desc": "URBANISMO. El inmueble NO cumple la normativa urbanística vigente, se realizaron con licencia conforme a normativa anterior y se encuentra FUERA DE ORDENACIÓN NO INSCRITA"
+  },
+  {
+    "id": 30232,
+    "codigo": "[URB2.1][A2]",
+    "cautela": "URB",
+    "desc": "URBANISMO. SIN apertura de expediente de infracción urbanística. El inmueble se construyó en contra de la normativa vigente y se encuentra FUERA DE ORDENACIÓN NO INSCRITA"
+  },
+  {
+    "id": 30233,
+    "codigo": "[URB3.3][A3]",
+    "cautela": "URB",
+    "desc": "TODAS LAS FINALIDADES y tipo de inmueble. Expropiación forzosa: nos lo indica la propiedad, NO se realiza el CÁLCULO"
+  },
+  {
+    "id": 30240,
+    "codigo": "[OTR1.1][A1]",
+    "cautela": "OTR",
+    "desc": "FUERA DE ORDENACIÓN NOTIFICADO al Ayuntamiento"
+  },
+  {
+    "id": 30241,
+    "codigo": "[OTR5.1][A1]",
+    "cautela": "OTR",
+    "desc": "TITULARES EN RÉGIMEN DE GANANCIALES. Se valora una finca registral completa, la cual pertenece a distintos titulares en régimen de gananciales"
+  }
+]

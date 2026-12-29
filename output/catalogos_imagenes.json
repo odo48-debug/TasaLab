@@ -1,0 +1,1123 @@
+{
+  "fuente": {
+    "clasificaciones": "snap_1/RESRAPID.DBF (CLAVE='CLASIMAGEN')",
+    "reglas_escalado": "snap_1/AUXIMAG.DBF"
+  },
+  "tipos_imagen": {
+    "0": "FICHERO DE DOCUMENTO (sin clasificar en informe / pestaña FICHEROS)",
+    "1": "FICHERO IMAGEN (fotografías y planos raster JPG / pestaña IMÁGENES)",
+    "7": "FICHERO PDF (documentación PDF clasificada / pestaña DOCUMENTOS PDF)"
+  },
+  "fallback_escalado_foto": {
+    "max_ancho": 1200,
+    "max_largo": 1200,
+    "color_bpp": 24,
+    "calidad_jpeg": 80
+  },
+  "clasificaciones": [
+    {
+      "codigo": "AFEAM",
+      "descripcion": "Afecciones ambientales VisualUrb",
+      "etiqueta": "AFEAM — Afecciones ambientales VisualUrb",
+      "otrodato": "",
+      "respuid": 4048
+    },
+    {
+      "codigo": "AFSDT",
+      "descripcion": "Afecciones ambientales Sociedad",
+      "etiqueta": "AFSDT — Afecciones ambientales Sociedad",
+      "otrodato": "",
+      "respuid": 5392
+    },
+    {
+      "codigo": "AFVAL",
+      "descripcion": "Afecciones ambientales Veltis - Resumen",
+      "etiqueta": "AFVAL — Afecciones ambientales Veltis - Resumen",
+      "otrodato": "",
+      "respuid": 5317
+    },
+    {
+      "codigo": "AFVOR",
+      "descripcion": "Afecciones ambientales Veltis - Basic",
+      "etiqueta": "AFVOR — Afecciones ambientales Veltis - Basic",
+      "otrodato": "",
+      "respuid": 5316
+    },
+    {
+      "codigo": "CATAS",
+      "descripcion": "Información catastral, descriptiva y gráfica",
+      "etiqueta": "CATAS — Información catastral, descriptiva y gráfica",
+      "otrodato": "2",
+      "respuid": 2285
+    },
+    {
+      "codigo": "CEDCA",
+      "descripcion": "Cédula calificación",
+      "etiqueta": "CEDCA — Cédula calificación",
+      "otrodato": "",
+      "respuid": 5518
+    },
+    {
+      "codigo": "CEE",
+      "descripcion": "CEE (Para Certificado de Eficiencia Energética)",
+      "etiqueta": "CEE — CEE (Para Certificado de Eficiencia Energética)",
+      "otrodato": "",
+      "respuid": 2529
+    },
+    {
+      "codigo": "CEETI",
+      "descripcion": "Etiqueta CEE",
+      "etiqueta": "CEETI — Etiqueta CEE",
+      "otrodato": "",
+      "respuid": 5523
+    },
+    {
+      "codigo": "CEJUS",
+      "descripcion": "CEE Justificante petición registro",
+      "etiqueta": "CEJUS — CEE Justificante petición registro",
+      "otrodato": "",
+      "respuid": 5520
+    },
+    {
+      "codigo": "CEPER",
+      "descripcion": "CEE pendiente Registro",
+      "etiqueta": "CEPER — CEE pendiente Registro",
+      "otrodato": "",
+      "respuid": 5522
+    },
+    {
+      "codigo": "CEREG",
+      "descripcion": "CEE Registrado",
+      "etiqueta": "CEREG — CEE Registrado",
+      "otrodato": "",
+      "respuid": 5521
+    },
+    {
+      "codigo": "CEROR",
+      "descripcion": "Certificado original",
+      "etiqueta": "CEROR — Certificado original",
+      "otrodato": "65",
+      "respuid": 2287
+    },
+    {
+      "codigo": "CROQU",
+      "descripcion": "Croquis del Inmueble",
+      "etiqueta": "CROQU — Croquis del Inmueble",
+      "otrodato": "4",
+      "respuid": 2278
+    },
+    {
+      "codigo": "DERRI",
+      "descripcion": "Derecho riego",
+      "etiqueta": "DERRI — Derecho riego",
+      "otrodato": "",
+      "respuid": 5519
+    },
+    {
+      "codigo": "DOALQ",
+      "descripcion": "Documentación alquiler",
+      "etiqueta": "DOALQ — Documentación alquiler",
+      "otrodato": "",
+      "respuid": 5513
+    },
+    {
+      "codigo": "DOCOM",
+      "descripcion": "Documentación comunidad propietarios",
+      "etiqueta": "DOCOM — Documentación comunidad propietarios",
+      "otrodato": "",
+      "respuid": 5517
+    },
+    {
+      "codigo": "DOCRE",
+      "descripcion": "Documentación registral",
+      "etiqueta": "DOCRE — Documentación registral",
+      "otrodato": "1",
+      "respuid": 2279
+    },
+    {
+      "codigo": "DOCUR",
+      "descripcion": "Documentación urbanística",
+      "etiqueta": "DOCUR — Documentación urbanística",
+      "otrodato": "",
+      "respuid": 3753
+    },
+    {
+      "codigo": "DOFLU",
+      "descripcion": "Documentación flujos de caja",
+      "etiqueta": "DOFLU — Documentación flujos de caja",
+      "otrodato": "",
+      "respuid": 5516
+    },
+    {
+      "codigo": "DOOBR",
+      "descripcion": "Documentación Obra",
+      "etiqueta": "DOOBR — Documentación Obra",
+      "otrodato": "",
+      "respuid": 5515
+    },
+    {
+      "codigo": "DOSEG",
+      "descripcion": "Documentación seguros",
+      "etiqueta": "DOSEG — Documentación seguros",
+      "otrodato": "",
+      "respuid": 5512
+    },
+    {
+      "codigo": "DOVVL",
+      "descripcion": "Documentación VML",
+      "etiqueta": "DOVVL — Documentación VML",
+      "otrodato": "",
+      "respuid": 5514
+    },
+    {
+      "codigo": "ESCRT",
+      "descripcion": "Escrituras",
+      "etiqueta": "ESCRT — Escrituras",
+      "otrodato": "",
+      "respuid": 4055
+    },
+    {
+      "codigo": "ESTAD",
+      "descripcion": "Datos estadísticos",
+      "etiqueta": "ESTAD — Datos estadísticos",
+      "otrodato": "6",
+      "respuid": 2282
+    },
+    {
+      "codigo": "ESTLO",
+      "descripcion": "Datos estadísticos (Localidad y Entorno)",
+      "etiqueta": "ESTLO — Datos estadísticos (Localidad y Entorno)",
+      "otrodato": "",
+      "respuid": 3939
+    },
+    {
+      "codigo": "ESTME",
+      "descripcion": "Datos estadísticos (Mercado)",
+      "etiqueta": "ESTME — Datos estadísticos (Mercado)",
+      "otrodato": "",
+      "respuid": 3940
+    },
+    {
+      "codigo": "EVOLU",
+      "descripcion": "Graficas de evolución",
+      "etiqueta": "EVOLU — Graficas de evolución",
+      "otrodato": "74",
+      "respuid": 2742
+    },
+    {
+      "codigo": "EXCEE",
+      "descripcion": "EXENTO CEE (Para Certificado de Eficiencia Energética)",
+      "etiqueta": "EXCEE — EXENTO CEE (Para Certificado de Eficiencia Energética)",
+      "otrodato": "",
+      "respuid": 4493
+    },
+    {
+      "codigo": "FOTMD",
+      "descripcion": "Extracto información de mercado (DEMANDA)",
+      "etiqueta": "FOTMD — Extracto información de mercado (DEMANDA)",
+      "otrodato": "",
+      "respuid": 3332
+    },
+    {
+      "codigo": "FOTMO",
+      "descripcion": "Extracto información de mercado (OFERTA)",
+      "etiqueta": "FOTMO — Extracto información de mercado (OFERTA)",
+      "otrodato": "",
+      "respuid": 3331
+    },
+    {
+      "codigo": "FOTMX",
+      "descripcion": "Extracto información de mercado (OTROS)",
+      "etiqueta": "FOTMX — Extracto información de mercado (OTROS)",
+      "otrodato": "",
+      "respuid": 3333
+    },
+    {
+      "codigo": "FOTOE",
+      "descripcion": "Fotografía Entorno",
+      "etiqueta": "FOTOE — Fotografía Entorno",
+      "otrodato": "",
+      "respuid": 2957
+    },
+    {
+      "codigo": "FOTOI",
+      "descripcion": "Fotografía Interior",
+      "etiqueta": "FOTOI — Fotografía Interior",
+      "otrodato": "",
+      "respuid": 2959
+    },
+    {
+      "codigo": "FOTOP",
+      "descripcion": "Fotografía Parcela",
+      "etiqueta": "FOTOP — Fotografía Parcela",
+      "otrodato": "",
+      "respuid": 3889
+    },
+    {
+      "codigo": "FOTOS",
+      "descripcion": "Fotografías",
+      "etiqueta": "FOTOS — Fotografías",
+      "otrodato": "7",
+      "respuid": 2277
+    },
+    {
+      "codigo": "FOTOW",
+      "descripcion": "Fotografía exterior procedente de Google Streetview",
+      "etiqueta": "FOTOW — Fotografía exterior procedente de Google Streetview",
+      "otrodato": "",
+      "respuid": 3559
+    },
+    {
+      "codigo": "FOTOX",
+      "descripcion": "Fotografía Exterior",
+      "etiqueta": "FOTOX — Fotografía Exterior",
+      "otrodato": "",
+      "respuid": 2958
+    },
+    {
+      "codigo": "FOTPA",
+      "descripcion": "Foto Portada",
+      "etiqueta": "FOTPA — Foto Portada",
+      "otrodato": "",
+      "respuid": 3344
+    },
+    {
+      "codigo": "FOTPO",
+      "descripcion": "Plano de ordenación/ calificación urbanística",
+      "etiqueta": "FOTPO — Plano de ordenación/ calificación urbanística",
+      "otrodato": "",
+      "respuid": 3330
+    },
+    {
+      "codigo": "FOTVI",
+      "descripcion": "Vista aerea",
+      "etiqueta": "FOTVI — Vista aerea",
+      "otrodato": "",
+      "respuid": 3329
+    },
+    {
+      "codigo": "INDIN",
+      "descripcion": "Indicadores inmobiliarios",
+      "etiqueta": "INDIN — Indicadores inmobiliarios",
+      "otrodato": "",
+      "respuid": 3888
+    },
+    {
+      "codigo": "INFTA",
+      "descripcion": "Informe tasación anterior",
+      "etiqueta": "INFTA — Informe tasación anterior",
+      "otrodato": "",
+      "respuid": 4027
+    },
+    {
+      "codigo": "IORIG",
+      "descripcion": "Informe original",
+      "etiqueta": "IORIG — Informe original",
+      "otrodato": "65",
+      "respuid": 2288
+    },
+    {
+      "codigo": "IVIBE",
+      "descripcion": "IVIBT1 (Informe de Vivienda)",
+      "etiqueta": "IVIBE — IVIBT1 (Informe de Vivienda)",
+      "otrodato": "31",
+      "respuid": 2538
+    },
+    {
+      "codigo": "MACRO",
+      "descripcion": "Datos macroeconómicos",
+      "etiqueta": "MACRO — Datos macroeconómicos",
+      "otrodato": "",
+      "respuid": 3887
+    },
+    {
+      "codigo": "MAPTX",
+      "descripcion": "Plano de situación (TASA MOVIL)",
+      "etiqueta": "MAPTX — Plano de situación (TASA MOVIL)",
+      "otrodato": "8",
+      "respuid": 2283
+    },
+    {
+      "codigo": "NVISI",
+      "descripcion": "No ficha de visita",
+      "etiqueta": "NVISI — No ficha de visita",
+      "otrodato": "",
+      "respuid": 3105
+    },
+    {
+      "codigo": "OTROS",
+      "descripcion": "Otros",
+      "etiqueta": "OTROS — Otros",
+      "otrodato": "3",
+      "respuid": 2281
+    },
+    {
+      "codigo": "PEPTX",
+      "descripcion": "Plano entorno próximo (TASA MOVIL)",
+      "etiqueta": "PEPTX — Plano entorno próximo (TASA MOVIL)",
+      "otrodato": "9",
+      "respuid": 2284
+    },
+    {
+      "codigo": "PLAUR",
+      "descripcion": "Planeamiento urbanístico",
+      "etiqueta": "PLAUR — Planeamiento urbanístico",
+      "otrodato": "66",
+      "respuid": 2411
+    },
+    {
+      "codigo": "PLSIE",
+      "descripcion": "Plano de situación (Entorno)",
+      "etiqueta": "PLSIE — Plano de situación (Entorno)",
+      "otrodato": "",
+      "respuid": 3886
+    },
+    {
+      "codigo": "PLSII",
+      "descripcion": "Plano de situación (Identificación)",
+      "etiqueta": "PLSII — Plano de situación (Identificación)",
+      "otrodato": "",
+      "respuid": 3884
+    },
+    {
+      "codigo": "PLSIL",
+      "descripcion": "Plano de situación (Localidad)",
+      "etiqueta": "PLSIL — Plano de situación (Localidad)",
+      "otrodato": "",
+      "respuid": 3885
+    },
+    {
+      "codigo": "PLSIT",
+      "descripcion": "Plano de situación",
+      "etiqueta": "PLSIT — Plano de situación",
+      "otrodato": "5",
+      "respuid": 2280
+    },
+    {
+      "codigo": "PLURB",
+      "descripcion": "Plano urbanístico",
+      "etiqueta": "PLURB — Plano urbanístico",
+      "otrodato": "",
+      "respuid": 2289
+    },
+    {
+      "codigo": "VAC00",
+      "descripcion": "Resultado del VAC de Acuña",
+      "etiqueta": "VAC00 — Resultado del VAC de Acuña",
+      "otrodato": "",
+      "respuid": 4046
+    },
+    {
+      "codigo": "VINCU",
+      "descripcion": "PDFS especiales",
+      "etiqueta": "VINCU — PDFS especiales",
+      "otrodato": "",
+      "respuid": 2286
+    },
+    {
+      "codigo": "VISIT",
+      "descripcion": "Ficha de visita",
+      "etiqueta": "VISIT — Ficha de visita",
+      "otrodato": "",
+      "respuid": 3104
+    }
+  ],
+  "clasificaciones_por_codigo": {
+    "FOTOS": "Fotografías",
+    "CROQU": "Croquis del Inmueble",
+    "DOCRE": "Documentación registral",
+    "PLSIT": "Plano de situación",
+    "OTROS": "Otros",
+    "ESTAD": "Datos estadísticos",
+    "MAPTX": "Plano de situación (TASA MOVIL)",
+    "PEPTX": "Plano entorno próximo (TASA MOVIL)",
+    "CATAS": "Información catastral, descriptiva y gráfica",
+    "VINCU": "PDFS especiales",
+    "CEROR": "Certificado original",
+    "IORIG": "Informe original",
+    "PLURB": "Plano urbanístico",
+    "PLAUR": "Planeamiento urbanístico",
+    "CEE": "CEE (Para Certificado de Eficiencia Energética)",
+    "IVIBE": "IVIBT1 (Informe de Vivienda)",
+    "EVOLU": "Graficas de evolución",
+    "FOTOE": "Fotografía Entorno",
+    "FOTOX": "Fotografía Exterior",
+    "FOTOI": "Fotografía Interior",
+    "VISIT": "Ficha de visita",
+    "NVISI": "No ficha de visita",
+    "FOTVI": "Vista aerea",
+    "FOTPO": "Plano de ordenación/ calificación urbanística",
+    "FOTMO": "Extracto información de mercado (OFERTA)",
+    "FOTMD": "Extracto información de mercado (DEMANDA)",
+    "FOTMX": "Extracto información de mercado (OTROS)",
+    "FOTPA": "Foto Portada",
+    "FOTOW": "Fotografía exterior procedente de Google Streetview",
+    "DOCUR": "Documentación urbanística",
+    "PLSII": "Plano de situación (Identificación)",
+    "PLSIL": "Plano de situación (Localidad)",
+    "PLSIE": "Plano de situación (Entorno)",
+    "MACRO": "Datos macroeconómicos",
+    "INDIN": "Indicadores inmobiliarios",
+    "FOTOP": "Fotografía Parcela",
+    "ESTLO": "Datos estadísticos (Localidad y Entorno)",
+    "ESTME": "Datos estadísticos (Mercado)",
+    "INFTA": "Informe tasación anterior",
+    "VAC00": "Resultado del VAC de Acuña",
+    "AFEAM": "Afecciones ambientales VisualUrb",
+    "ESCRT": "Escrituras",
+    "EXCEE": "EXENTO CEE (Para Certificado de Eficiencia Energética)",
+    "AFVOR": "Afecciones ambientales Veltis - Basic",
+    "AFVAL": "Afecciones ambientales Veltis - Resumen",
+    "AFSDT": "Afecciones ambientales Sociedad",
+    "DOSEG": "Documentación seguros",
+    "DOALQ": "Documentación alquiler",
+    "DOVVL": "Documentación VML",
+    "DOOBR": "Documentación Obra",
+    "DOFLU": "Documentación flujos de caja",
+    "DOCOM": "Documentación comunidad propietarios",
+    "CEDCA": "Cédula calificación",
+    "DERRI": "Derecho riego",
+    "CEJUS": "CEE Justificante petición registro",
+    "CEREG": "CEE Registrado",
+    "CEPER": "CEE pendiente Registro",
+    "CEETI": "Etiqueta CEE"
+  },
+  "reglas_escalado_por_empresa": {
+    "00": {
+      "DOCRE": {
+        "escala": true,
+        "max_ancho": 1600,
+        "max_largo": 1600,
+        "color_bpp": 8,
+        "compresion": 30
+      },
+      "FOTOS": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "PLSIT": {
+        "escala": true,
+        "max_ancho": 1600,
+        "max_largo": 1600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "OTROS": {
+        "escala": true,
+        "max_ancho": 1600,
+        "max_largo": 1600,
+        "color_bpp": 8,
+        "compresion": 30
+      },
+      "ESTAD": {
+        "escala": true,
+        "max_ancho": 1600,
+        "max_largo": 1600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "MAPTX": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "PEPTX": {
+        "escala": true,
+        "max_ancho": 1600,
+        "max_largo": 1600,
+        "color_bpp": 24,
+        "compresion": 30
+      },
+      "CATAS": {
+        "escala": true,
+        "max_ancho": 1600,
+        "max_largo": 1600,
+        "color_bpp": 8,
+        "compresion": 30
+      },
+      "VINCU": {
+        "escala": true,
+        "max_ancho": 1600,
+        "max_largo": 1600,
+        "color_bpp": 8,
+        "compresion": 30
+      },
+      "EVOLU": {
+        "escala": true,
+        "max_ancho": 1600,
+        "max_largo": 1600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "FOTOE": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "FOTOX": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "FOTOI": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "NVISI": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "FOTPA": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "FOTVI": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "FOTPO": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "FOTMO": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "FOTMD": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "FOTMX": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "FOTOW": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "PLSII": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "PLSIL": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "PLSIE": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "MACRO": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "INDIN": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "FOTOP": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "ESTLO": {
+        "escala": true,
+        "max_ancho": 3000,
+        "max_largo": 3000,
+        "color_bpp": 24,
+        "compresion": 10
+      },
+      "ESTME": {
+        "escala": true,
+        "max_ancho": 3000,
+        "max_largo": 3000,
+        "color_bpp": 24,
+        "compresion": 10
+      },
+      "ESCRT": {
+        "escala": true,
+        "max_ancho": 1600,
+        "max_largo": 1600,
+        "color_bpp": 8,
+        "compresion": 30
+      }
+    },
+    "01": {
+      "DOCRE": {
+        "escala": true,
+        "max_ancho": 1600,
+        "max_largo": 1600,
+        "color_bpp": 8,
+        "compresion": 30
+      },
+      "FOTOS": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "PLSIT": {
+        "escala": true,
+        "max_ancho": 1600,
+        "max_largo": 1600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "OTROS": {
+        "escala": true,
+        "max_ancho": 1600,
+        "max_largo": 1600,
+        "color_bpp": 8,
+        "compresion": 30
+      },
+      "ESTAD": {
+        "escala": true,
+        "max_ancho": 1600,
+        "max_largo": 1600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "MAPTX": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "PEPTX": {
+        "escala": true,
+        "max_ancho": 1600,
+        "max_largo": 1600,
+        "color_bpp": 24,
+        "compresion": 30
+      },
+      "CATAS": {
+        "escala": true,
+        "max_ancho": 1600,
+        "max_largo": 1600,
+        "color_bpp": 8,
+        "compresion": 30
+      },
+      "VINCU": {
+        "escala": true,
+        "max_ancho": 1600,
+        "max_largo": 1600,
+        "color_bpp": 8,
+        "compresion": 30
+      },
+      "EVOLU": {
+        "escala": true,
+        "max_ancho": 1600,
+        "max_largo": 1600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "FOTOE": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "FOTOX": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "FOTOI": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "NVISI": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "FOTPA": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "FOTVI": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "FOTPO": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "FOTMO": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "FOTMD": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "FOTMX": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "FOTOW": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "PLSII": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "PLSIL": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "PLSIE": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "MACRO": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "INDIN": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "FOTOP": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "ESTLO": {
+        "escala": true,
+        "max_ancho": 3000,
+        "max_largo": 3000,
+        "color_bpp": 24,
+        "compresion": 10
+      },
+      "ESTME": {
+        "escala": true,
+        "max_ancho": 3000,
+        "max_largo": 3000,
+        "color_bpp": 24,
+        "compresion": 10
+      },
+      "ESCRT": {
+        "escala": true,
+        "max_ancho": 1600,
+        "max_largo": 1600,
+        "color_bpp": 8,
+        "compresion": 30
+      }
+    },
+    "09": {
+      "DOCRE": {
+        "escala": true,
+        "max_ancho": 1600,
+        "max_largo": 1600,
+        "color_bpp": 8,
+        "compresion": 30
+      },
+      "FOTOS": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "PLSIT": {
+        "escala": true,
+        "max_ancho": 1600,
+        "max_largo": 1600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "OTROS": {
+        "escala": true,
+        "max_ancho": 1600,
+        "max_largo": 1600,
+        "color_bpp": 8,
+        "compresion": 30
+      },
+      "ESTAD": {
+        "escala": true,
+        "max_ancho": 1600,
+        "max_largo": 1600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "MAPTX": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "PEPTX": {
+        "escala": true,
+        "max_ancho": 1600,
+        "max_largo": 1600,
+        "color_bpp": 24,
+        "compresion": 30
+      },
+      "CATAS": {
+        "escala": true,
+        "max_ancho": 1600,
+        "max_largo": 1600,
+        "color_bpp": 8,
+        "compresion": 30
+      },
+      "VINCU": {
+        "escala": true,
+        "max_ancho": 1600,
+        "max_largo": 1600,
+        "color_bpp": 8,
+        "compresion": 30
+      },
+      "EVOLU": {
+        "escala": true,
+        "max_ancho": 1600,
+        "max_largo": 1600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "FOTOE": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "FOTOX": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "FOTOI": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "NVISI": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "FOTPA": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "FOTVI": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "FOTPO": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "FOTMO": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "FOTMD": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "FOTMX": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "FOTOW": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "PLSII": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "PLSIL": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "PLSIE": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "MACRO": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "INDIN": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "FOTOP": {
+        "escala": true,
+        "max_ancho": 600,
+        "max_largo": 600,
+        "color_bpp": 24,
+        "compresion": 50
+      },
+      "ESTLO": {
+        "escala": true,
+        "max_ancho": 3000,
+        "max_largo": 3000,
+        "color_bpp": 24,
+        "compresion": 10
+      },
+      "ESTME": {
+        "escala": true,
+        "max_ancho": 3000,
+        "max_largo": 3000,
+        "color_bpp": 24,
+        "compresion": 10
+      },
+      "ESCRT": {
+        "escala": true,
+        "max_ancho": 1600,
+        "max_largo": 1600,
+        "color_bpp": 8,
+        "compresion": 30
+      }
+    }
+  }
+}

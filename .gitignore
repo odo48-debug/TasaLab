@@ -1,0 +1,46 @@
+# Secretos y entorno local
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+
+# Carpetas privadas, snapshots y expedientes locales
+snap_1/
+snap_2/
+schema_real/
+cic/
+exp_entrada/
+exp_ficticio/
+exp_referencia/
+caso_prueba/
+gemini.md
+
+# Extensión de testigos (excluida de este repositorio)
+extension/
+pipeline/testigo_extractor.py
+testigo.json
+tabla.md
+
+# Archivos auxiliares / scripts de análisis offline
+pipeline/mapa_columnas_tasacion.json
+scripts/*
+!scripts/tas_patcher.py
+
+# Salidas generadas: ignorar todo excepto los catálogos y esquemas necesarios en ejecución
+output/*
+!output/tasa_catalogs.py
+!output/catalogos_imagenes.json
+!output/esquema_real.json
+!output/reglas_obligatorias.json
+!output/catalogos_grandes/
+output/catalogos_grandes/*
+!output/catalogos_grandes/tm_arbol.json
+!output/catalogos_grandes/registro.json
+!output/catalogos_grandes/auxadver.json
+!output/catalogos_grandes/aevadver.json
+!output/catalogos_grandes/aevadver_ids.json
+!output/catalogos_grandes/resrapid.json
+

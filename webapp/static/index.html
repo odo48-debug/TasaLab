@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TASA Lab — Gestor de Tasaciones ECO/805/2003</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Barra lateral izquierda -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">TL</div>
+        <div>
+          <div class="brand-title">TASA Lab</div>
+          <div class="brand-sub">Pipeline ECO/805/2003</div>
+        </div>
+      </div>
+
+      <button id="btn-new-job" class="btn btn-primary btn-full">+ Nuevo expediente</button>
+
+      <div class="sidebar-section-header">
+        <span>Historial local</span>
+        <div class="sidebar-header-actions">
+          <button id="btn-clear-error-jobs" class="icon-btn icon-btn-danger hidden" title="Eliminar expedientes con error" aria-label="Eliminar expedientes con error">&#128465;</button>
+          <button id="btn-refresh-jobs" class="icon-btn" title="Actualizar lista">&#x21bb;</button>
+        </div>
+      </div>
+
+      <div id="jobs-list" class="jobs-list">
+        <div class="empty-hint">Cargando expedientes...</div>
+      </div>
+    </aside>
+
+    <!-- Área principal -->
+    <main class="main-area">
+      <!-- VISTA 1: NUEVO EXPEDIENTE -->
+      <section id="view-new" class="view-pane">
+        <div class="page-header">
+          <div>
+            <h1>Nuevo expediente de tasación</h1>
+            <p class="muted">Sube el archivo <code>entrada.tas</code>, la documentación PDF y las fotografías de visita para extraer y cumplimentar el expediente automáticamente.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h2>1. Expediente base (<code>entrada.tas</code>)</h2>
+            <span id="tas-status-pill" class="badge badge-neutral">Pendiente</span>
+          </div>
+          <div id="drop-tas" class="dropzone dropzone-compact">
+            <input id="input-tas" type="file" accept=".tas" hidden />
+            <div class="dropzone-content">
+              <div class="drop-icon">&#128193;</div>
+              <div>
+                <strong>Arrastra aquí <code>entrada.tas</code></strong> o <span class="link-like">haz clic para seleccionar</span>
+              </div>
+              <div class="muted small">Se inspeccionará al instante (formato TNT/TN, perfil y unidades pre-creadas)</div>
+            </div>
+          </div>
+          <div id="tas-inspect-card" class="inspect-card hidden"></div>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-header">
+              <h2>2. Documentación PDF</h2>
+              <span id="docs-count-pill" class="badge badge-neutral">0 archivos</span>
+            </div>
+            <div id="drop-docs" class="dropzone">
+              <input id="input-docs" type="file" accept=".pdf,application/pdf" multiple hidden />
+              <div class="dropzone-content">
+                <div class="drop-icon">&#128196;</div>
+                <div><strong>Arrastra PDFs aquí</strong> (Nota Simple, Catastro, ordenanza/planeamiento, IBI, contratos)</div>
+                <div class="muted small">O haz clic para añadir varios archivos</div>
+              </div>
+            </div>
+            <ul id="docs-file-list" class="file-list"></ul>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <h2>3. Fotos de visita</h2>
+              <span id="fotos-count-pill" class="badge badge-neutral">0 fotos</span>
+            </div>
+            <div id="drop-fotos" class="dropzone">
+              <input id="input-fotos" type="file" accept="image/*" multiple hidden />
+              <div class="dropzone-content">
+                <div class="drop-icon">&#128247;</div>
+                <div><strong>Arrastra imágenes aquí</strong> (fachada, estancias, instalaciones)</div>
+                <div class="muted small">Se redimensionan automáticamente a &le; 1568 px antes del análisis</div>
+              </div>
+            </div>
+            <div id="fotos-thumb-grid" class="thumb-grid"></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h2>4. Notas de visita y parámetros de ejecución</h2>
+          </div>
+          <div class="form-group">
+            <div class="notas-label-row">
+              <label for="input-notas">Notas de visita (superficie comprobada, instalaciones, observaciones en campo)</label>
+              <div class="dictation-controls">
+                <span id="dictation-interim" class="dictation-interim hidden"></span>
+                <button id="btn-dictate-notas" type="button" class="btn btn-sm btn-outline" title="Dictar notas de visita por micrófono (es-ES)">&#127908; Dictar</button>
+              </div>
+            </div>
+            <textarea id="input-notas" rows="4" placeholder="Ej.: Superficie útil comprobada 82,4 m². Calefacción caldera individual gas natural. Trastero nº 4 en bajo cubierta..."></textarea>
+          </div>
+          <div class="form-row-3">
+            <div class="form-group">
+              <label for="input-effort">Nivel de esfuerzo (<code>claude-haiku-5-5</code>)</label>
+              <select id="input-effort">
+                <option value="low">low — Rápido y económico</option>
+                <option value="medium" selected>medium — Recomendado</option>
+                <option value="high">high — Máximo detalle</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="input-nnro">Nuevo NNRO (opcional, 6 dígitos)</label>
+              <input id="input-nnro" type="text" maxlength="6" placeholder="Ej.: 999915 (evita colisiones)" />
+            </div>
+            <div class="form-group align-end">
+              <button id="btn-submit-job" class="btn btn-primary btn-lg btn-full" disabled>
+                Analizar y generar .tas
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel SSE de progreso en vivo -->
+        <div id="progress-panel" class="card progress-panel hidden">
+          <div class="card-header">
+            <h2>Progreso del análisis en vivo</h2>
+            <div id="progress-usage" class="muted small">Tokens: 0 · $0.0000</div>
+          </div>
+          <div class="steps-bar" id="progress-steps">
+            <div class="step-pill" data-stage="inspect">1. Inspección</div>
+            <div class="step-pill" data-stage="documental">2. Documental</div>
+            <div class="step-pill" data-stage="inspeccion">3. Inspección visual</div>
+            <div class="step-pill" data-stage="tabulado">4. Tabulado TNT</div>
+            <div class="step-pill" data-stage="redaccion">5. Redacción</div>
+            <div class="step-pill" data-stage="maps">6. Mapas y GPS</div>
+            <div class="step-pill" data-stage="patch">7. Parcheo .tas</div>
+          </div>
+          <div id="progress-log" class="progress-log"></div>
+        </div>
+      </section>
+
+      <!-- VISTA 2: REVISIÓN Y EDICIÓN (HUMAN-IN-THE-LOOP) -->
+      <section id="view-review" class="view-pane hidden">
+        <div class="review-sticky-header">
+          <div class="review-title-block">
+            <div class="review-title-row">
+              <h1 id="rev-title">Expediente</h1>
+              <span id="rev-badge-formato" class="badge badge-navy">TNT</span>
+              <span id="rev-badge-perfil" class="badge badge-slate">VIVIENDA</span>
+              <span id="rev-badge-unidades" class="badge badge-neutral">1 unidad</span>
+              <span id="rev-badge-alertas" class="badge badge-ok">Sin alertas</span>
+            </div>
+            <div id="rev-subtitle" class="muted small"></div>
+          </div>
+          <div class="review-actions">
+            <div class="nnro-inline">
+              <label for="rev-nnro">NNRO:</label>
+              <input id="rev-nnro" type="text" maxlength="6" placeholder="Original" />
+            </div>
+            <button id="btn-rebuild" class="btn btn-secondary">Aplicar cambios y regenerar .tas</button>
+            <a id="btn-download" class="btn btn-success" href="#" download>Descargar .tas</a>
+          </div>
+        </div>
+
+        <div class="tabs-bar" id="review-tabs">
+          <button class="tab-btn active" data-tab="resumen">1. Resumen y Alertas</button>
+          <button class="tab-btn" data-tab="unidades">2. Unidades y Registro</button>
+          <button class="tab-btn" data-tab="inspeccion">3. Inspección e Instalaciones</button>
+          <button class="tab-btn" data-tab="tabulado" id="tab-btn-tabulado">4. Tabulado TNT</button>
+          <button class="tab-btn" data-tab="redaccion">5. Redacción y Memos</button>
+          <button class="tab-btn" data-tab="evidencias">6. Evidencias</button>
+          <button class="tab-btn" data-tab="adjuntos" id="tab-btn-adjuntos">7. Adjuntos (.tas)</button>
+        </div>
+
+        <div id="tab-resumen" class="tab-panel active"></div>
+        <div id="tab-unidades" class="tab-panel"></div>
+        <div id="tab-inspeccion" class="tab-panel"></div>
+        <div id="tab-tabulado" class="tab-panel"></div>
+        <div id="tab-redaccion" class="tab-panel"></div>
+        <div id="tab-evidencias" class="tab-panel"></div>
+        <div id="tab-adjuntos" class="tab-panel"></div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Modal visor de foto / PDF -->
+  <div id="media-modal" class="modal hidden">
+    <div class="modal-backdrop"></div>
+    <div class="modal-box">
+      <div class="modal-header">
+        <strong id="modal-title">Vista previa</strong>
+        <button id="modal-close" class="icon-btn">&times;</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Toast de notificaciones -->
+  <div id="toast-container" class="toast-container"></div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
